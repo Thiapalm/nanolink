@@ -369,6 +369,7 @@
         <field name="Sim.Pins">1=A 2=K</field>
         <field name="Sim.Params">temp=24</field>
         <field name="Manufacturer Part Number">LTST-C191KSKT</field>
+        <field name="CompanyPN">T-LED-006</field>
         <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
         <field name="Datasheet">https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf</field>
         <field name="Description">LED Yellow, 0603</field>
@@ -378,6 +379,7 @@
       <property name="Sim.Pins" value="1=A 2=K"/>
       <property name="Sim.Params" value="temp=24"/>
       <property name="Manufacturer Part Number" value="LTST-C191KSKT"/>
+      <property name="CompanyPN" value="T-LED-006"/>
       <property name="Sheetname" value="Nanolink"/>
       <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
       <property name="ki_keywords" value="LED Yellow, 0603"/>
@@ -402,6 +404,7 @@
         <field name="Sim.Pins">1=A 2=K</field>
         <field name="Sim.Params">temp=24</field>
         <field name="Manufacturer Part Number">LTST-C191KSKT</field>
+        <field name="CompanyPN">T-LED-006</field>
         <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
         <field name="Datasheet">https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf</field>
         <field name="Description">LED Yellow, 0603</field>
@@ -411,6 +414,7 @@
       <property name="Sim.Pins" value="1=A 2=K"/>
       <property name="Sim.Params" value="temp=24"/>
       <property name="Manufacturer Part Number" value="LTST-C191KSKT"/>
+      <property name="CompanyPN" value="T-LED-006"/>
       <property name="Sheetname" value="Nanolink"/>
       <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
       <property name="ki_keywords" value="LED Yellow, 0603"/>

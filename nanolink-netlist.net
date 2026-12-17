@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/tmp-kibot-net_sch_print-rl25_168/nanolink.kicad_sch")
+		(source "/tmp/tmp-kibot-net_sch_print-r1v33ijz/nanolink.kicad_sch")
 		(date "Date")
 		(tool "Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1")
 		(textvar
@@ -849,6 +849,8 @@
 				(field
 					(name "Manufacturer Part Number") "LTST-C191KSKT")
 				(field
+					(name "CompanyPN") "T-LED-006")
+				(field
 					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
 				(field
 					(name "Datasheet") "https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf")
@@ -875,6 +877,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "LTST-C191KSKT")
+			)
+			(property
+				(name "CompanyPN")
+				(value "T-LED-006")
 			)
 			(property
 				(name "Sheetname")
@@ -923,6 +929,8 @@
 				(field
 					(name "Manufacturer Part Number") "LTST-C191KSKT")
 				(field
+					(name "CompanyPN") "T-LED-006")
+				(field
 					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
 				(field
 					(name "Datasheet") "https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf")
@@ -949,6 +957,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "LTST-C191KSKT")
+			)
+			(property
+				(name "CompanyPN")
+				(value "T-LED-006")
 			)
 			(property
 				(name "Sheetname")
