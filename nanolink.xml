@@ -1,0 +1,1492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/github/workspace/nanolink.kicad_sch</source>
+    <date>Date1</date>
+    <tool>Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1</tool>
+    <textvar name="ASSEMBLY_NOTES"/>
+    <textvar name="BOARD_NAME">Nanolink</textvar>
+    <textvar name="COMPANY">Palmieri Studios</textvar>
+    <textvar name="DESIGNER">Thiago Palmieri</textvar>
+    <textvar name="FABRICATION_NOTES"/>
+    <textvar name="GIT_HASH_PCB">c1446a9</textvar>
+    <textvar name="GIT_HASH_SCH">1330622</textvar>
+    <textvar name="GIT_URL">https://github.com/Thiapalm/nanolink.git</textvar>
+    <textvar name="PROJECT_NAME">Nanolink</textvar>
+    <textvar name="RELEASE_BODY_1.0.0"/>
+    <textvar name="RELEASE_BODY_1.0.1"/>
+    <textvar name="RELEASE_BODY_1.0.2"/>
+    <textvar name="RELEASE_BODY_1.1.0"/>
+    <textvar name="RELEASE_BODY_UNRELEASED">Version Unreleased not found.</textvar>
+    <textvar name="RELEASE_DATE">17-Dec-2026</textvar>
+    <textvar name="RELEASE_DATE_NUM">2026-12-17</textvar>
+    <textvar name="RELEASE_TITLE_1.0.0"/>
+    <textvar name="RELEASE_TITLE_1.0.1"/>
+    <textvar name="RELEASE_TITLE_1.0.2"/>
+    <textvar name="RELEASE_TITLE_1.1.0"/>
+    <textvar name="RELEASE_TITLE_UNRELEASED">Version Unreleased not found.</textvar>
+    <textvar name="REVISION">+ (Unreleased)</textvar>
+    <textvar name="SHEET_NAME_1">Cover Page</textvar>
+    <textvar name="SHEET_NAME_10">......................................</textvar>
+    <textvar name="SHEET_NAME_11">......................................</textvar>
+    <textvar name="SHEET_NAME_12">......................................</textvar>
+    <textvar name="SHEET_NAME_13">......................................</textvar>
+    <textvar name="SHEET_NAME_14">......................................</textvar>
+    <textvar name="SHEET_NAME_15">......................................</textvar>
+    <textvar name="SHEET_NAME_16">......................................</textvar>
+    <textvar name="SHEET_NAME_17">......................................</textvar>
+    <textvar name="SHEET_NAME_18">......................................</textvar>
+    <textvar name="SHEET_NAME_19">......................................</textvar>
+    <textvar name="SHEET_NAME_2">Block Diagram</textvar>
+    <textvar name="SHEET_NAME_20">......................................</textvar>
+    <textvar name="SHEET_NAME_21">......................................</textvar>
+    <textvar name="SHEET_NAME_22">......................................</textvar>
+    <textvar name="SHEET_NAME_23">......................................</textvar>
+    <textvar name="SHEET_NAME_24">......................................</textvar>
+    <textvar name="SHEET_NAME_25">......................................</textvar>
+    <textvar name="SHEET_NAME_26">......................................</textvar>
+    <textvar name="SHEET_NAME_27">......................................</textvar>
+    <textvar name="SHEET_NAME_28">......................................</textvar>
+    <textvar name="SHEET_NAME_29">......................................</textvar>
+    <textvar name="SHEET_NAME_3">Project Architecture</textvar>
+    <textvar name="SHEET_NAME_30">......................................</textvar>
+    <textvar name="SHEET_NAME_31">......................................</textvar>
+    <textvar name="SHEET_NAME_32">......................................</textvar>
+    <textvar name="SHEET_NAME_33">......................................</textvar>
+    <textvar name="SHEET_NAME_34">......................................</textvar>
+    <textvar name="SHEET_NAME_35">......................................</textvar>
+    <textvar name="SHEET_NAME_36">......................................</textvar>
+    <textvar name="SHEET_NAME_37">......................................</textvar>
+    <textvar name="SHEET_NAME_38">......................................</textvar>
+    <textvar name="SHEET_NAME_39">......................................</textvar>
+    <textvar name="SHEET_NAME_4">Nanolink</textvar>
+    <textvar name="SHEET_NAME_40">......................................</textvar>
+    <textvar name="SHEET_NAME_5">Revision History</textvar>
+    <textvar name="SHEET_NAME_6">......................................</textvar>
+    <textvar name="SHEET_NAME_7">......................................</textvar>
+    <textvar name="SHEET_NAME_8">......................................</textvar>
+    <textvar name="SHEET_NAME_9">......................................</textvar>
+    <textvar name="VARIANT">DRAFT</textvar>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company>Palmieri Studios</company>
+        <rev>+ (Unreleased)</rev>
+        <date>Date2</date>
+        <source>nanolink.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/Block Diagram/" tstamps="/82da9dbf-ba38-4d08-ba35-a220fa2963b1/">
+      <title_block>
+        <title>Block Diagram</title>
+        <company>Palmieri Studios</company>
+        <rev>+ (Unreleased)</rev>
+        <date>Date2</date>
+        <source>Block Diagram.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/Project Architecture/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/">
+      <title_block>
+        <title>Project Architecture</title>
+        <company>Palmieri Studios</company>
+        <rev>+ (Unreleased)</rev>
+        <date>Date2</date>
+        <source>Project Architecture.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/">
+      <title_block>
+        <title>Nanolink</title>
+        <company>Palmieri Studios</company>
+        <rev>+ (Unreleased)</rev>
+        <date>Date2</date>
+        <source>Section A - Nanolink.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/Revision History/" tstamps="/6e125bd6-2f99-4e5d-b3ea-4899f4540739/">
+      <title_block>
+        <title>Revision History</title>
+        <company>Palmieri Studios</company>
+        <rev>+ (Unreleased)</rev>
+        <date>Date2</date>
+        <source>Revision History.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>c=10e-6</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder</footprint>
+      <datasheet>https://datasheets.kyocera-avx.com/cx5r-KGM.pdf</datasheet>
+      <description>capacitor, 10uF, 0603, X5R, 6.3V</description>
+      <fields>
+        <field name="Sim.Device">C</field>
+        <field name="Sim.Params">c=10e-6</field>
+        <field name="CompanyPN">T-CAP-010</field>
+        <field name="Manufacturer Part Number">06036D106MAT2A</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://datasheets.kyocera-avx.com/cx5r-KGM.pdf</field>
+        <field name="Description">capacitor, 10uF, 0603, X5R, 6.3V</field>
+      </fields>
+      <libsource lib="0_capacitors" part="06036D106MAT2A" description="capacitor, 10uF, 0603, X5R, 6.3V"/>
+      <property name="Sim.Device" value="C"/>
+      <property name="Sim.Params" value="c=10e-6"/>
+      <property name="CompanyPN" value="T-CAP-010"/>
+      <property name="Manufacturer Part Number" value="06036D106MAT2A"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor, 10uF, 0603, X5R, 6.3V"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>b8ff30aa-b1f1-460c-b56f-f94b5c90675d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>c=47e-7</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder</footprint>
+      <datasheet>https://www.digikey.com/en/products/detail/taiyo-yuden/EMK107ABJ475KA-T/2573873</datasheet>
+      <description>capacitor, 4.7uF, 0603, X5R, 16V</description>
+      <fields>
+        <field name="Sim.Device">C</field>
+        <field name="Sim.Params">c=47e-7</field>
+        <field name="CompanyPN">T-CAP-008</field>
+        <field name="Manufacturer Part Number">EMK107ABJ475KA-T</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://www.digikey.com/en/products/detail/taiyo-yuden/EMK107ABJ475KA-T/2573873</field>
+        <field name="Description">capacitor, 4.7uF, 0603, X5R, 16V</field>
+      </fields>
+      <libsource lib="0_capacitors" part="EMK107ABJ475KA-T" description="capacitor, 4.7uF, 0603, X5R, 16V"/>
+      <property name="Sim.Device" value="C"/>
+      <property name="Sim.Params" value="c=47e-7"/>
+      <property name="CompanyPN" value="T-CAP-008"/>
+      <property name="Manufacturer Part Number" value="EMK107ABJ475KA-T"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor, 4.7uF, 0603, X5R, 16V"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>3e7e8e9c-0fb1-4490-a0b7-a3cf3f5fc407</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>c=47e-7</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder</footprint>
+      <datasheet>https://www.digikey.com/en/products/detail/taiyo-yuden/EMK107ABJ475KA-T/2573873</datasheet>
+      <description>capacitor, 4.7uF, 0603, X5R, 16V</description>
+      <fields>
+        <field name="Sim.Device">C</field>
+        <field name="Sim.Params">c=47e-7</field>
+        <field name="CompanyPN">T-CAP-008</field>
+        <field name="Manufacturer Part Number">EMK107ABJ475KA-T</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://www.digikey.com/en/products/detail/taiyo-yuden/EMK107ABJ475KA-T/2573873</field>
+        <field name="Description">capacitor, 4.7uF, 0603, X5R, 16V</field>
+      </fields>
+      <libsource lib="0_capacitors" part="EMK107ABJ475KA-T" description="capacitor, 4.7uF, 0603, X5R, 16V"/>
+      <property name="Sim.Device" value="C"/>
+      <property name="Sim.Params" value="c=47e-7"/>
+      <property name="CompanyPN" value="T-CAP-008"/>
+      <property name="Manufacturer Part Number" value="EMK107ABJ475KA-T"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor, 4.7uF, 0603, X5R, 16V"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>2e78fed9-784f-4e49-a567-bb020beb5899</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>c=100e-9</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</footprint>
+      <datasheet>https://www.mouser.com/datasheet/2/210/WTC_MLCC_General_Purpose-1534899.pdf</datasheet>
+      <description>capacitor, 100nF, 0805, X7R, 50V, ceramic</description>
+      <fields>
+        <field name="CompanyPN">T-CAP-004</field>
+        <field name="Sim.Device">C</field>
+        <field name="Sim.Params">c=100e-9</field>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Manufacturer Part Number">0805B104K500CT</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/210/WTC_MLCC_General_Purpose-1534899.pdf</field>
+        <field name="Description">capacitor, 100nF, 0805, X7R, 50V, ceramic</field>
+      </fields>
+      <libsource lib="0_capacitors" part="0805B104K500CT" description="capacitor, 100nF, 0805, X7R, 50V, ceramic"/>
+      <property name="CompanyPN" value="T-CAP-004"/>
+      <property name="Sim.Device" value="C"/>
+      <property name="Sim.Params" value="c=100e-9"/>
+      <property name="Sim.Pins" value="1=+ 2=-"/>
+      <property name="Manufacturer Part Number" value="0805B104K500CT"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="capacitor, 0.47uF, 0603, X7R, 25V"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>058cf77f-155f-40ae-8000-0e67375a3fc5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>SP0502BAHT</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf</datasheet>
+      <description>TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package</description>
+      <fields>
+        <field name="Manufacturer Part Number">SP0502BAHT</field>
+        <field name="CompanyPN">T-DIO-001</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf</field>
+        <field name="Description">TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package</field>
+      </fields>
+      <libsource lib="0_diodes" part="SP0502BAHT" description="TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package"/>
+      <property name="Manufacturer Part Number" value="SP0502BAHT"/>
+      <property name="CompanyPN" value="T-DIO-001"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="usb esd protection suppression transient"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>f119d6e9-e295-470b-8d17-bd495218d957</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>Green</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <datasheet>https://br.mouser.com/datasheet/2/244/LUMX_S_A0010422453_1-2552044.pdf</datasheet>
+      <description>LED Green, 0603, 2.2V, 20mA</description>
+      <fields>
+        <field name="Sim.Device">D</field>
+        <field name="Sim.Pins">1=A 2=K</field>
+        <field name="Sim.Params">temp=24</field>
+        <field name="CompanyPN">T-LED-002</field>
+        <field name="Manufacturer Part Number">SML-LX0603GW-TR</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet">https://br.mouser.com/datasheet/2/244/LUMX_S_A0010422453_1-2552044.pdf</field>
+        <field name="Description">LED Green, 0603, 2.2V, 20mA</field>
+      </fields>
+      <libsource lib="0_leds" part="SML-LX0603GW-TR" description="LED Green, 0603, 2.2V, 20mA"/>
+      <property name="Sim.Device" value="D"/>
+      <property name="Sim.Pins" value="1=A 2=K"/>
+      <property name="Sim.Params" value="temp=24"/>
+      <property name="CompanyPN" value="T-LED-002"/>
+      <property name="Manufacturer Part Number" value="SML-LX0603GW-TR"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="LED Green, 0603, 2.2V, 20mA"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>f172de41-97a5-4b4d-9eaa-76511b869ede</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>yellow</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <datasheet>https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf</datasheet>
+      <description>LED Yellow, 0603</description>
+      <fields>
+        <field name="Sim.Device">D</field>
+        <field name="Sim.Pins">1=A 2=K</field>
+        <field name="Sim.Params">temp=24</field>
+        <field name="Manufacturer Part Number">LTST-C191KSKT</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet">https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf</field>
+        <field name="Description">LED Yellow, 0603</field>
+      </fields>
+      <libsource lib="0_leds" part="LTST-C191KSKT" description="LED Yellow, 0603"/>
+      <property name="Sim.Device" value="D"/>
+      <property name="Sim.Pins" value="1=A 2=K"/>
+      <property name="Sim.Params" value="temp=24"/>
+      <property name="Manufacturer Part Number" value="LTST-C191KSKT"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="LED Yellow, 0603"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>d1625ace-4fc0-49e8-b029-9d63c8e6b7b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>yellow</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <datasheet>https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf</datasheet>
+      <description>LED Yellow, 0603</description>
+      <fields>
+        <field name="Sim.Device">D</field>
+        <field name="Sim.Pins">1=A 2=K</field>
+        <field name="Sim.Params">temp=24</field>
+        <field name="Manufacturer Part Number">LTST-C191KSKT</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet">https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf</field>
+        <field name="Description">LED Yellow, 0603</field>
+      </fields>
+      <libsource lib="0_leds" part="LTST-C191KSKT" description="LED Yellow, 0603"/>
+      <property name="Sim.Device" value="D"/>
+      <property name="Sim.Pins" value="1=A 2=K"/>
+      <property name="Sim.Params" value="temp=24"/>
+      <property name="Manufacturer Part Number" value="LTST-C191KSKT"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="LED Yellow, 0603"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>f09f90f8-b147-4080-b64f-d31c48f3c498</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="FID1">
+      <value>Fiducial</value>
+      <footprint>Fiducial:Fiducial_0.5mm_Mask1mm</footprint>
+      <description>Fiducial Marker</description>
+      <fields>
+        <field name="Footprint">Fiducial:Fiducial_0.5mm_Mask1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Fiducial Marker</field>
+      </fields>
+      <libsource lib="0_helpers" part="Fiducial" description="Fiducial Marker"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="fiducial marker"/>
+      <property name="ki_fp_filters" value="Fiducial*"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>b1a9ebd6-65f7-42cb-b661-d3db44d2d5c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="FID2">
+      <value>Fiducial</value>
+      <footprint>Fiducial:Fiducial_0.5mm_Mask1mm</footprint>
+      <description>Fiducial Marker</description>
+      <fields>
+        <field name="Footprint">Fiducial:Fiducial_0.5mm_Mask1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Fiducial Marker</field>
+      </fields>
+      <libsource lib="0_helpers" part="Fiducial" description="Fiducial Marker"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="fiducial marker"/>
+      <property name="ki_fp_filters" value="Fiducial*"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>78b5b0df-9c81-4cc5-b114-d5fb7ec4a584</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="FID3">
+      <value>Fiducial</value>
+      <footprint>Fiducial:Fiducial_0.5mm_Mask1mm</footprint>
+      <description>Fiducial Marker</description>
+      <fields>
+        <field name="Footprint">Fiducial:Fiducial_0.5mm_Mask1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Fiducial Marker</field>
+      </fields>
+      <libsource lib="0_helpers" part="Fiducial" description="Fiducial Marker"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="fiducial marker"/>
+      <property name="ki_fp_filters" value="Fiducial*"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>2ad0c6a6-b404-49c2-9a6c-e8300e6c5ed5</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>1x3 pin vertical</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_agilbrick_2_54mm_btb_header_g800.pdf</datasheet>
+      <description>Headers &amp; Wire Housings Pin Header 2.54mm Pitch STR DIP,1x3Pin,G/F,LCP,8.08mm*2.54mm*3.18mm,Color-Black</description>
+      <fields>
+        <field name="CompanyPN"/>
+        <field name="Manufacturer Part Number">G800LR305018EU</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet">https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_agilbrick_2_54mm_btb_header_g800.pdf</field>
+        <field name="Description">Headers &amp; Wire Housings Pin Header 2.54mm Pitch STR DIP,1x3Pin,G/F,LCP,8.08mm*2.54mm*3.18mm,Color-Black</field>
+      </fields>
+      <libsource lib="0_connectors" part="G800LR305018EU" description="Headers &amp; Wire Housings Pin Header 2.54mm Pitch STR DIP,1x3Pin,G/F,LCP,8.08mm*2.54mm*3.18mm,Color-Black"/>
+      <property name="CompanyPN" value=""/>
+      <property name="Manufacturer Part Number" value="G800LR305018EU"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="Headers &amp; Wire Housings Pin Header 2.54mm Pitch STR DIP,1x3Pin,G/F,LCP,8.08mm*2.54mm*3.18mm,Color-Black"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>8b2f7f51-29b8-4b63-8572-fbf31e5abc0c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>USB4105-GF-A-060</value>
+      <footprint>0_connectors:GCT_USB4105-GF-A-060</footprint>
+      <datasheet>https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-060_GCT.pdf</datasheet>
+      <description>USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole</description>
+      <fields>
+        <field name="DATASHEET_URL">https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-060_GCT.pdf</field>
+        <field name="MANUFACTURER">GCT</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">3.31mm</field>
+        <field name="MPN">USB4105-GF-A-060</field>
+        <field name="PARTREV">B3</field>
+        <field name="SOURCE_URL">https://www.snapeda.com/parts/USB4105-GF-A-060/Global+Connector+Technology/view-part/</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="CompanyPN">T-CON-011</field>
+        <field name="Footprint">0_connectors:GCT_USB4105-GF-A-060</field>
+        <field name="Datasheet">https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-060_GCT.pdf</field>
+        <field name="Description">USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole</field>
+      </fields>
+      <libsource lib="0_connectors" part="USB4105-GF-A-060" description="USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole"/>
+      <property name="DATASHEET_URL" value="https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-060_GCT.pdf"/>
+      <property name="MANUFACTURER" value="GCT"/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value="3.31mm"/>
+      <property name="MPN" value="USB4105-GF-A-060"/>
+      <property name="PARTREV" value="B3"/>
+      <property name="SOURCE_URL" value="https://www.snapeda.com/parts/USB4105-GF-A-060/Global+Connector+Technology/view-part/"/>
+      <property name="STANDARD" value="Manufacturer Recommendations"/>
+      <property name="CompanyPN" value="T-CON-011"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>3e435746-a4d3-4936-aed8-d740e0e01de4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A4_B9"/>
+            <pin num="B4_A9"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="B8"/>
+            <pin num="A1_B12"/>
+            <pin num="B1_A12"/>
+            <pin num="SH1"/>
+            <pin num="SH2"/>
+            <pin num="SH3"/>
+            <pin num="SH4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Conn_01x04</value>
+      <footprint>0_connectors:PinHeader_1x04_P2.54mm_Horizontal</footprint>
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Footprint">0_connectors:PinHeader_1x04_P2.54mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="0_connectors" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>6c129a69-377c-4537-a889-b2eb7e9b345c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>330R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <datasheet>https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf?ref_disty=mouser</datasheet>
+      <description>ferrite, 220R, 2.5A, 0805</description>
+      <fields>
+        <field name="CompanyPN">T-FER-001</field>
+        <field name="Manufacturer Part Number">MPZ2012S331AT000</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet">https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf?ref_disty=mouser</field>
+        <field name="Description">ferrite, 220R, 2.5A, 0805</field>
+      </fields>
+      <libsource lib="0_ferrites" part="MPZ2012S331AT000" description="ferrite, 220R, 2.5A, 0805"/>
+      <property name="CompanyPN" value="T-FER-001"/>
+      <property name="Manufacturer Part Number" value="MPZ2012S331AT000"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="ferrite, 220R, 2.5A, 0805"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>07e0d6c5-8ad6-4e1b-b4da-e9c3b438f33c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L2">
+      <value>330R</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <datasheet>https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf?ref_disty=mouser</datasheet>
+      <description>ferrite, 220R, 2.5A, 0805</description>
+      <fields>
+        <field name="CompanyPN">T-FER-001</field>
+        <field name="Manufacturer Part Number">MPZ2012S331AT000</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet">https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf?ref_disty=mouser</field>
+        <field name="Description">ferrite, 220R, 2.5A, 0805</field>
+      </fields>
+      <libsource lib="0_ferrites" part="MPZ2012S331AT000" description="ferrite, 220R, 2.5A, 0805"/>
+      <property name="CompanyPN" value="T-FER-001"/>
+      <property name="Manufacturer Part Number" value="MPZ2012S331AT000"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="ferrite, 220R, 2.5A, 0805"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>d4f41586-0926-47c1-8fa4-6ebde05c3a8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>5.1K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</footprint>
+      <datasheet>https://www.vishay.com/doc?20035</datasheet>
+      <description>RESISTOR, 5.1K, 1%, 1/3W 0603</description>
+      <fields>
+        <field name="CompanyPN">M-RES-058</field>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Sim.Device">R</field>
+        <field name="Sim.Params">r=5100</field>
+        <field name="Manufacturer Part Number">CRCW06035K10FKEC</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://www.vishay.com/doc?20035</field>
+        <field name="Description">RESISTOR, 5.1K, 1%, 1/3W 0603</field>
+      </fields>
+      <libsource lib="0_resistors" part="CRCW06035K10FKEC" description="RESISTOR, 5.1K, 1%, 1/3W 0603"/>
+      <property name="CompanyPN" value="M-RES-058"/>
+      <property name="Sim.Pins" value="1=+ 2=-"/>
+      <property name="Sim.Device" value="R"/>
+      <property name="Sim.Params" value="r=5100"/>
+      <property name="Manufacturer Part Number" value="CRCW06035K10FKEC"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="RESISTOR, 5.1K, 1%, 1/3W 0603"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>66ca9db7-6694-4850-b943-a6b87aaff807</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>5.1K</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</footprint>
+      <datasheet>https://www.vishay.com/doc?20035</datasheet>
+      <description>RESISTOR, 5.1K, 1%, 1/3W 0603</description>
+      <fields>
+        <field name="CompanyPN">M-RES-058</field>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Sim.Device">R</field>
+        <field name="Sim.Params">r=5100</field>
+        <field name="Manufacturer Part Number">CRCW06035K10FKEC</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://www.vishay.com/doc?20035</field>
+        <field name="Description">RESISTOR, 5.1K, 1%, 1/3W 0603</field>
+      </fields>
+      <libsource lib="0_resistors" part="CRCW06035K10FKEC" description="RESISTOR, 5.1K, 1%, 1/3W 0603"/>
+      <property name="CompanyPN" value="M-RES-058"/>
+      <property name="Sim.Pins" value="1=+ 2=-"/>
+      <property name="Sim.Device" value="R"/>
+      <property name="Sim.Params" value="r=5100"/>
+      <property name="Manufacturer Part Number" value="CRCW06035K10FKEC"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="RESISTOR, 5.1K, 1%, 1/3W 0603"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>827ef370-8576-47c1-a6f7-8a8a0d3b7c4f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>33</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</footprint>
+      <datasheet>https://www.vishay.com/doc?20035</datasheet>
+      <description>RESISTOR, 33R, 1%, 1/10W 0603</description>
+      <fields>
+        <field name="Sim.Device">R</field>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Sim.Params">r=33</field>
+        <field name="CompanyPN">T-RES-004</field>
+        <field name="Manufacturer Part Number">CRCW060333R0FKEA</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://www.vishay.com/doc?20035</field>
+        <field name="Description">RESISTOR, 33R, 1%, 1/10W 0603</field>
+      </fields>
+      <libsource lib="0_resistors" part="CRCW060333R0FKEA" description="RESISTOR, 33R, 1%, 1/10W 0603"/>
+      <property name="Sim.Device" value="R"/>
+      <property name="Sim.Pins" value="1=+ 2=-"/>
+      <property name="Sim.Params" value="r=33"/>
+      <property name="CompanyPN" value="T-RES-004"/>
+      <property name="Manufacturer Part Number" value="CRCW060333R0FKEA"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="RESISTOR, 33R, 1%, 1/10W, 0603"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>51b00217-c89d-4992-a58e-7520ffd6093a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>33</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</footprint>
+      <datasheet>https://www.vishay.com/doc?20035</datasheet>
+      <description>RESISTOR, 33R, 1%, 1/10W 0603</description>
+      <fields>
+        <field name="Sim.Device">R</field>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Sim.Params">r=33</field>
+        <field name="CompanyPN">T-RES-004</field>
+        <field name="Manufacturer Part Number">CRCW060333R0FKEA</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://www.vishay.com/doc?20035</field>
+        <field name="Description">RESISTOR, 33R, 1%, 1/10W 0603</field>
+      </fields>
+      <libsource lib="0_resistors" part="CRCW060333R0FKEA" description="RESISTOR, 33R, 1%, 1/10W 0603"/>
+      <property name="Sim.Device" value="R"/>
+      <property name="Sim.Pins" value="1=+ 2=-"/>
+      <property name="Sim.Params" value="r=33"/>
+      <property name="CompanyPN" value="T-RES-004"/>
+      <property name="Manufacturer Part Number" value="CRCW060333R0FKEA"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="RESISTOR, 33R, 1%, 1/10W, 0603"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>de92c4bc-aa82-4b15-bc7c-563eea3f2cc0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</footprint>
+      <datasheet>https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf</datasheet>
+      <description>RESISTOR, 330R, 5%, 1/10W, 0603</description>
+      <fields>
+        <field name="Sim.Device">R</field>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Sim.Params">r=330</field>
+        <field name="Manufacturer Part Number">ERJ-3GEYJ331V</field>
+        <field name="CompanyPN">T-RES-004</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf</field>
+        <field name="Description">RESISTOR, 330R, 5%, 1/10W, 0603</field>
+      </fields>
+      <libsource lib="0_resistors" part="ERJ-3GEYJ331V" description="RESISTOR, 330R, 5%, 1/10W, 0603"/>
+      <property name="Sim.Device" value="R"/>
+      <property name="Sim.Pins" value="1=+ 2=-"/>
+      <property name="Sim.Params" value="r=330"/>
+      <property name="Manufacturer Part Number" value="ERJ-3GEYJ331V"/>
+      <property name="CompanyPN" value="T-RES-004"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="RESISTOR, 330R, 5%, 1/10W, 0603"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>14551095-ac33-4f1c-83ea-f693a3b68ca7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</footprint>
+      <datasheet>https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf</datasheet>
+      <description>RESISTOR, 330R, 5%, 1/10W, 0603</description>
+      <fields>
+        <field name="Sim.Device">R</field>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Sim.Params">r=330</field>
+        <field name="Manufacturer Part Number">ERJ-3GEYJ331V</field>
+        <field name="CompanyPN">T-RES-004</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf</field>
+        <field name="Description">RESISTOR, 330R, 5%, 1/10W, 0603</field>
+      </fields>
+      <libsource lib="0_resistors" part="ERJ-3GEYJ331V" description="RESISTOR, 330R, 5%, 1/10W, 0603"/>
+      <property name="Sim.Device" value="R"/>
+      <property name="Sim.Pins" value="1=+ 2=-"/>
+      <property name="Sim.Params" value="r=330"/>
+      <property name="Manufacturer Part Number" value="ERJ-3GEYJ331V"/>
+      <property name="CompanyPN" value="T-RES-004"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="RESISTOR, 330R, 5%, 1/10W, 0603"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>4023c2dc-693c-4116-bb04-e740aff12570</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</footprint>
+      <datasheet>https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf</datasheet>
+      <description>RESISTOR, 330R, 5%, 1/10W, 0603</description>
+      <fields>
+        <field name="Sim.Device">R</field>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Sim.Params">r=330</field>
+        <field name="Manufacturer Part Number">ERJ-3GEYJ331V</field>
+        <field name="CompanyPN">T-RES-004</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf</field>
+        <field name="Description">RESISTOR, 330R, 5%, 1/10W, 0603</field>
+      </fields>
+      <libsource lib="0_resistors" part="ERJ-3GEYJ331V" description="RESISTOR, 330R, 5%, 1/10W, 0603"/>
+      <property name="Sim.Device" value="R"/>
+      <property name="Sim.Pins" value="1=+ 2=-"/>
+      <property name="Sim.Params" value="r=330"/>
+      <property name="Manufacturer Part Number" value="ERJ-3GEYJ331V"/>
+      <property name="CompanyPN" value="T-RES-004"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="RESISTOR, 330R, 5%, 1/10W, 0603"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>fab48c13-4217-4890-8fdc-c4b3b3b73071</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="S1">
+      <value>MSA-G</value>
+      <datasheet>https://www.mouser.com/datasheet/2/4/msa_g_data_sheet-3395932.pdf</datasheet>
+      <description>Headers &amp; Wire Housings CLOSED TOP .100 GOLD PLATED</description>
+      <fields>
+        <field name="CompanyPN">T-CON-003</field>
+        <field name="Manufacturer Part Number">MSA-G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/4/msa_g_data_sheet-3395932.pdf</field>
+        <field name="Description">Headers &amp; Wire Housings CLOSED TOP .100 GOLD PLATED</field>
+      </fields>
+      <libsource lib="0_helpers" part="MSA-G" description="Headers &amp; Wire Housings CLOSED TOP .100 GOLD PLATED"/>
+      <property name="CompanyPN" value="T-CON-003"/>
+      <property name="Manufacturer Part Number" value="MSA-G"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="exclude_from_board"/>
+      <property name="ki_keywords" value="Headers &amp; Wire Housings CLOSED TOP .100 GOLD PLATED"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>193a2acc-00bd-4cf6-9fde-9f5e8553a62e</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>FT230XS</value>
+      <footprint>0_chips:SSOP-16_3.9x4.9mm_P0.635mm</footprint>
+      <datasheet>https://ftdichip.com/wp-content/uploads/2025/06/DS_FT230X.pdf</datasheet>
+      <description>Full-Speed USB to Basic UART, SSOP-16</description>
+      <fields>
+        <field name="CompanyPN">T-ICC-019</field>
+        <field name="Footprint">0_chips:SSOP-16_3.9x4.9mm_P0.635mm</field>
+        <field name="Datasheet">https://ftdichip.com/wp-content/uploads/2025/06/DS_FT230X.pdf</field>
+        <field name="Description">Full-Speed USB to Basic UART, SSOP-16</field>
+      </fields>
+      <libsource lib="0_chips" part="FT230XS" description="Full-Speed USB to Basic UART, SSOP-16"/>
+      <property name="CompanyPN" value="T-ICC-019"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="FTDI USB UART interface converter"/>
+      <property name="ki_fp_filters" value="SSOP*3.9x4.9mm?P0.635mm*"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>b19318cb-838e-4ba2-b621-361a220cad81</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="10"/>
+            <pin num="5"/>
+            <pin num="13"/>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="4"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="7"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>AMS1117-1.8</value>
+      <footprint>0_chips:SOT-223-3_TabPin2</footprint>
+      <datasheet>http://www.advanced-monolithic.com/pdf/ds1117.pdf</datasheet>
+      <description>1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223</description>
+      <fields>
+        <field name="CompanyPN">T-ICC-020</field>
+        <field name="Footprint">0_chips:SOT-223-3_TabPin2</field>
+        <field name="Datasheet">http://www.advanced-monolithic.com/pdf/ds1117.pdf</field>
+        <field name="Description">1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223</field>
+      </fields>
+      <libsource lib="0_chips" part="AMS1117-1.8" description="1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223"/>
+      <property name="CompanyPN" value="T-ICC-020"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="ki_keywords" value="linear regulator ldo fixed positive"/>
+      <property name="ki_fp_filters" value="SOT?223*TabPin2*"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>7021be90-5bbc-46b5-b4cc-888d8c91dd1c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="0_capacitors" part="06036D106MAT2A">
+      <description>capacitor, 10uF, 0603, X5R, 6.3V</description>
+      <docs>https://datasheets.kyocera-avx.com/cx5r-KGM.pdf</docs>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">${SIM.PARAMS}</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://datasheets.kyocera-avx.com/cx5r-KGM.pdf</field>
+        <field name="Description">capacitor, 10uF, 0603, X5R, 6.3V</field>
+        <field name="Sim.Device">C</field>
+        <field name="Sim.Params">c=10e-6</field>
+        <field name="CompanyPN">T-CAP-010</field>
+        <field name="Manufacturer Part Number">06036D106MAT2A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_capacitors" part="0805B104K500CT">
+      <description>capacitor, 100nF, 0805, X7R, 50V, ceramic</description>
+      <docs>https://www.mouser.com/datasheet/2/210/WTC_MLCC_General_Purpose-1534899.pdf</docs>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">${SIM.PARAMS}</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder</field>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/210/WTC_MLCC_General_Purpose-1534899.pdf</field>
+        <field name="Description">capacitor, 100nF, 0805, X7R, 50V, ceramic</field>
+        <field name="CompanyPN">T-CAP-004</field>
+        <field name="Sim.Device">C</field>
+        <field name="Sim.Params">c=100e-9</field>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Manufacturer Part Number">0805B104K500CT</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_capacitors" part="EMK107ABJ475KA-T">
+      <description>capacitor, 4.7uF, 0603, X5R, 16V</description>
+      <docs>https://www.digikey.com/en/products/detail/taiyo-yuden/EMK107ABJ475KA-T/2573873</docs>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">${SIM.PARAMS}</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://www.digikey.com/en/products/detail/taiyo-yuden/EMK107ABJ475KA-T/2573873</field>
+        <field name="Description">capacitor, 4.7uF, 0603, X5R, 16V</field>
+        <field name="Sim.Device">C</field>
+        <field name="Sim.Params">c=47e-7</field>
+        <field name="CompanyPN">T-CAP-008</field>
+        <field name="Manufacturer Part Number">EMK107ABJ475KA-T</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_chips" part="AMS1117-1.8">
+      <description>1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223</description>
+      <docs>http://www.advanced-monolithic.com/pdf/ds1117.pdf</docs>
+      <footprints>
+        <fp>SOT?223*TabPin2*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AMS1117-1.8</field>
+        <field name="Footprint">0_chips:SOT-223-3_TabPin2</field>
+        <field name="Datasheet">http://www.advanced-monolithic.com/pdf/ds1117.pdf</field>
+        <field name="Description">1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223</field>
+        <field name="CompanyPN">T-ICC-020</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="VO" type="power_out"/>
+        <pin num="3" name="VI" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_chips" part="FT230XS">
+      <description>Full-Speed USB to Basic UART, SSOP-16</description>
+      <docs>https://ftdichip.com/wp-content/uploads/2025/06/DS_FT230X.pdf</docs>
+      <footprints>
+        <fp>SSOP*3.9x4.9mm?P0.635mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">FT230XS</field>
+        <field name="Footprint">0_chips:SSOP-16_3.9x4.9mm_P0.635mm</field>
+        <field name="Datasheet">https://ftdichip.com/wp-content/uploads/2025/06/DS_FT230X.pdf</field>
+        <field name="Description">Full-Speed USB to Basic UART, SSOP-16</field>
+        <field name="KLC_S4.2_VCC">This is not a power converter chip</field>
+        <field name="KLC_S4.2_3V3OUT">This is not a power converter chip</field>
+        <field name="CompanyPN">T-ICC-019</field>
+      </fields>
+      <pins>
+        <pin num="1" name="TXD" type="output"/>
+        <pin num="2" name="~{RTS}" type="output"/>
+        <pin num="3" name="VCCIO" type="power_in"/>
+        <pin num="4" name="RXD" type="input"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="~{CTS}" type="input"/>
+        <pin num="7" name="CBUS2" type="bidirectional"/>
+        <pin num="8" name="USBDP" type="bidirectional"/>
+        <pin num="9" name="USBDM" type="bidirectional"/>
+        <pin num="10" name="3V3OUT" type="power_out"/>
+        <pin num="11" name="~{RESET}" type="input"/>
+        <pin num="12" name="VCC" type="power_in"/>
+        <pin num="13" name="GND" type="passive"/>
+        <pin num="14" name="CBUS1" type="bidirectional"/>
+        <pin num="15" name="CBUS0" type="bidirectional"/>
+        <pin num="16" name="CBUS3" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_connectors" part="Conn_01x04">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint">0_connectors:PinHeader_1x04_P2.54mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_connectors" part="G800LR305018EU">
+      <description>Headers &amp; Wire Housings Pin Header 2.54mm Pitch STR DIP,1x3Pin,G/F,LCP,8.08mm*2.54mm*3.18mm,Color-Black</description>
+      <docs>https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_agilbrick_2_54mm_btb_header_g800.pdf</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">1x3 pin vertical</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet">https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_agilbrick_2_54mm_btb_header_g800.pdf</field>
+        <field name="Description">Headers &amp; Wire Housings Pin Header 2.54mm Pitch STR DIP,1x3Pin,G/F,LCP,8.08mm*2.54mm*3.18mm,Color-Black</field>
+        <field name="CompanyPN"/>
+        <field name="Manufacturer Part Number">G800LR305018EU</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_connectors" part="USB4105-GF-A-060">
+      <description>USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole</description>
+      <docs>https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-060_GCT.pdf</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB4105-GF-A-060</field>
+        <field name="Footprint">0_connectors:GCT_USB4105-GF-A-060</field>
+        <field name="Datasheet">https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-060_GCT.pdf</field>
+        <field name="Description">USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole</field>
+        <field name="DATASHEET_URL">https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-060_GCT.pdf</field>
+        <field name="MANUFACTURER">GCT</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">3.31mm</field>
+        <field name="MPN">USB4105-GF-A-060</field>
+        <field name="PARTREV">B3</field>
+        <field name="SOURCE_URL">https://www.snapeda.com/parts/USB4105-GF-A-060/Global+Connector+Technology/view-part/</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="CompanyPN">T-CON-011</field>
+      </fields>
+      <pins>
+        <pin num="A1_B12" name="GND" type="power_in"/>
+        <pin num="A4_B9" name="VBUS" type="power_in"/>
+        <pin num="A5" name="CC1" type="bidirectional"/>
+        <pin num="A6" name="DP1" type="bidirectional"/>
+        <pin num="A7" name="DN1" type="bidirectional"/>
+        <pin num="A8" name="SBU1" type="bidirectional"/>
+        <pin num="B1_A12" name="GND__1" type="power_in"/>
+        <pin num="B4_A9" name="VBUS__1" type="power_in"/>
+        <pin num="B5" name="CC2" type="bidirectional"/>
+        <pin num="B6" name="DP2" type="bidirectional"/>
+        <pin num="B7" name="DN2" type="bidirectional"/>
+        <pin num="B8" name="SBU2" type="bidirectional"/>
+        <pin num="SH1" name="SHELL_GND" type="power_in"/>
+        <pin num="SH2" name="SHELL_GND__1" type="power_in"/>
+        <pin num="SH3" name="SHELL_GND__2" type="power_in"/>
+        <pin num="SH4" name="SHELL_GND__3" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_diodes" part="SP0502BAHT">
+      <description>TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package</description>
+      <docs>http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">SP0502BAHT</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf</field>
+        <field name="Description">TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package</field>
+        <field name="Manufacturer Part Number">SP0502BAHT</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="K" type="passive"/>
+        <pin num="3" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_ferrites" part="MPZ2012S331AT000">
+      <description>ferrite, 220R, 2.5A, 0805</description>
+      <docs>https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf?ref_disty=mouser</docs>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">330R</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet">https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf?ref_disty=mouser</field>
+        <field name="Description">ferrite, 220R, 2.5A, 0805</field>
+        <field name="CompanyPN">T-FER-001</field>
+        <field name="Manufacturer Part Number">MPZ2012S331AT000</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_helpers" part="Fiducial">
+      <description>Fiducial Marker</description>
+      <footprints>
+        <fp>Fiducial*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">FID</field>
+        <field name="Value">Fiducial</field>
+        <field name="Footprint">Fiducial:Fiducial_0.5mm_Mask1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Fiducial Marker</field>
+      </fields>
+    </libpart>
+    <libpart lib="0_helpers" part="MSA-G">
+      <description>Headers &amp; Wire Housings CLOSED TOP .100 GOLD PLATED</description>
+      <docs>https://www.mouser.com/datasheet/2/4/msa_g_data_sheet-3395932.pdf</docs>
+      <fields>
+        <field name="Reference">S</field>
+        <field name="Value">MSA-G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.mouser.com/datasheet/2/4/msa_g_data_sheet-3395932.pdf</field>
+        <field name="Description">Headers &amp; Wire Housings CLOSED TOP .100 GOLD PLATED</field>
+        <field name="CompanyPN"/>
+        <field name="Manufacturer Part Number">MSA-G</field>
+      </fields>
+    </libpart>
+    <libpart lib="0_leds" part="LTST-C191KSKT">
+      <description>LED Yellow, 0603</description>
+      <docs>https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf</docs>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">yellow</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet">https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf</field>
+        <field name="Description">LED Yellow, 0603</field>
+        <field name="Sim.Device">D</field>
+        <field name="Sim.Pins">1=A 2=K</field>
+        <field name="Sim.Params">temp=24</field>
+        <field name="Manufacturer Part Number">LTST-C191KSKT</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_leds" part="SML-LX0603GW-TR">
+      <description>LED Green, 0603, 2.2V, 20mA</description>
+      <docs>https://br.mouser.com/datasheet/2/244/LUMX_S_A0010422453_1-2552044.pdf</docs>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Green</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet">https://br.mouser.com/datasheet/2/244/LUMX_S_A0010422453_1-2552044.pdf</field>
+        <field name="Description">LED Green, 0603, 2.2V, 20mA</field>
+        <field name="Sim.Device">D</field>
+        <field name="Sim.Pins">1=A 2=K</field>
+        <field name="Sim.Params">temp=24</field>
+        <field name="CompanyPN">T-LED-002</field>
+        <field name="Manufacturer Part Number">SML-LX0603GW-TR</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_resistors" part="CRCW060333R0FKEA">
+      <description>RESISTOR, 33R, 1%, 1/10W 0603</description>
+      <docs>https://www.vishay.com/doc?20035</docs>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">33</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://www.vishay.com/doc?20035</field>
+        <field name="Description">RESISTOR, 33R, 1%, 1/10W 0603</field>
+        <field name="Sim.Device">R</field>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Sim.Params">r=33</field>
+        <field name="CompanyPN">T-RES-004</field>
+        <field name="Manufacturer Part Number">CRCW060333R0FKEA</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_resistors" part="CRCW06035K10FKEC">
+      <description>RESISTOR, 5.1K, 1%, 1/3W 0603</description>
+      <docs>https://www.vishay.com/doc?20035</docs>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">5.1K</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://www.vishay.com/doc?20035</field>
+        <field name="Description">RESISTOR, 5.1K, 1%, 1/3W 0603</field>
+        <field name="CompanyPN"/>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Sim.Device">R</field>
+        <field name="Sim.Params">r=5100</field>
+        <field name="Manufacturer Part Number">CRCW06035K10FKEC</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="0_resistors" part="ERJ-3GEYJ331V">
+      <description>RESISTOR, 330R, 5%, 1/10W, 0603</description>
+      <docs>https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf</docs>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">330</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder</field>
+        <field name="Datasheet">https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf</field>
+        <field name="Description">RESISTOR, 330R, 5%, 1/10W, 0603</field>
+        <field name="Sim.Device">R</field>
+        <field name="Sim.Pins">1=+ 2=-</field>
+        <field name="Sim.Params">r=330</field>
+        <field name="Manufacturer Part Number">ERJ-3GEYJ331V</field>
+        <field name="CompanyPN">T-RES-004</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries/>
+  <nets>
+    <net code="1" name="+1V8" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="VO_2" pintype="power_out"/>
+    </net>
+    <net code="2" name="+3.3V" class="Default">
+      <node ref="J1" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="3V3OUT_10" pintype="power_out"/>
+    </net>
+    <net code="3" name="+5V" class="Power 5V">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="L2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="VCC_12" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="VI_3" pintype="power_in"/>
+    </net>
+    <net code="4" name="/Project Architecture/Nanolink/DN" class="Default">
+      <node ref="D1" pin="2" pinfunction="K_2" pintype="passive"/>
+      <node ref="J2" pin="A7" pinfunction="DN1_A7" pintype="bidirectional"/>
+      <node ref="J2" pin="B7" pinfunction="DN2_B7" pintype="bidirectional"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/Project Architecture/Nanolink/DP" class="Default">
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J2" pin="A6" pinfunction="DP1_A6" pintype="bidirectional"/>
+      <node ref="J2" pin="B6" pinfunction="DP2_B6" pintype="bidirectional"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/Project Architecture/Nanolink/RXI" class="Default">
+      <node ref="J3" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="RXD_4" pintype="input"/>
+    </net>
+    <net code="7" name="/Project Architecture/Nanolink/RXLED" class="Default">
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="CBUS2_7" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="/Project Architecture/Nanolink/TXLED" class="Default">
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="CBUS1_14" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="/Project Architecture/Nanolink/TXO" class="Default">
+      <node ref="J3" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="TXD_1" pintype="output"/>
+    </net>
+    <net code="10" name="/Project Architecture/Nanolink/USBN" class="Default">
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="USBDM_9" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/Project Architecture/Nanolink/USBP" class="Default">
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="USBDP_8" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="GND" class="GND">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="D1" pin="3" pinfunction="A_3" pintype="passive"/>
+      <node ref="J2" pin="A1_B12" pinfunction="GND_A1_B12" pintype="power_in"/>
+      <node ref="J2" pin="B1_A12" pinfunction="GND__1_B1_A12" pintype="power_in"/>
+      <node ref="J3" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
+      <node ref="L1" pin="2" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="GND_13" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="GND_1" pintype="power_in"/>
+    </net>
+    <net code="13" name="Net-(D2-K)" class="Default">
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(D3-K)" class="Default">
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(D4-K)" class="Default">
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(J2-CC1)" class="Default">
+      <node ref="J2" pin="A5" pinfunction="CC1_A5" pintype="bidirectional"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(J2-CC2)" class="Default">
+      <node ref="J2" pin="B5" pinfunction="CC2_B5" pintype="bidirectional"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="18" name="Net-(J2-SHELL_GND)" class="Default">
+      <node ref="J2" pin="SH1" pinfunction="SHELL_GND_SH1" pintype="power_in"/>
+      <node ref="J2" pin="SH2" pinfunction="SHELL_GND__1_SH2" pintype="power_in"/>
+      <node ref="J2" pin="SH3" pinfunction="SHELL_GND__2_SH3" pintype="power_in"/>
+      <node ref="J2" pin="SH4" pinfunction="SHELL_GND__3_SH4" pintype="power_in"/>
+      <node ref="L1" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="Net-(J2-VBUS)" class="Default">
+      <node ref="J2" pin="A4_B9" pinfunction="VBUS_A4_B9" pintype="power_in"/>
+      <node ref="J2" pin="B4_A9" pinfunction="VBUS__1_B4_A9" pintype="power_in"/>
+      <node ref="L2" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="VCC" class="Default">
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="~{RESET}_11" pintype="input"/>
+      <node ref="U1" pin="3" pinfunction="VCCIO_3" pintype="power_in"/>
+    </net>
+    <net code="21" name="unconnected-(J2-SBU1-PadA8)" class="Default">
+      <node ref="J2" pin="A8" pinfunction="SBU1_A8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="22" name="unconnected-(J2-SBU2-PadB8)" class="Default">
+      <node ref="J2" pin="B8" pinfunction="SBU2_B8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="23" name="unconnected-(U1-CBUS0-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="CBUS0_15" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="24" name="unconnected-(U1-CBUS3-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="CBUS3_16" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="25" name="unconnected-(U1-~{CTS}-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="~{CTS}_6" pintype="input+no_connect"/>
+    </net>
+    <net code="26" name="unconnected-(U1-~{RTS}-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="~{RTS}_2" pintype="output+no_connect"/>
+    </net>
+  </nets>
+</export>
