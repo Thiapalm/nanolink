@@ -10214,6 +10214,17 @@
 				)
 			)
 		)
+		(property "CompanyPN" "T-LED-006"
+			(at 248.92 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2bfe48b4-af7f-4d0f-ac56-8f2dce525780")
 		)
@@ -10959,6 +10970,17 @@
 			)
 		)
 		(property "Manufacturer Part Number" "LTST-C191KSKT"
+			(at 261.62 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "CompanyPN" "T-LED-006"
 			(at 261.62 46.99 0)
 			(hide yes)
 			(show_name no)
