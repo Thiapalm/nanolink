@@ -642,6 +642,17 @@
 					)
 				)
 			)
+			(property "Manufacturer Part Number" "AMS1117-1.8 SOT-223"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "linear regulator ldo fixed positive"
 				(at 0 0 0)
 				(show_name no)
@@ -819,6 +830,17 @@
 				)
 			)
 			(property "CompanyPN" "T-ICC-019"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "FT230XS-R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8316,6 +8338,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number" "AMS1117-1.8 SOT-223"
+			(at 172.72 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "9bcf2ebf-8712-4cbd-8cf4-30e6604c4dac")
 		)
@@ -9523,6 +9556,17 @@
 			)
 		)
 		(property "CompanyPN" "T-ICC-019"
+			(at 190.5 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "FT230XS-R"
 			(at 190.5 125.73 0)
 			(hide yes)
 			(show_name no)
