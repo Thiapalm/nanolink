@@ -945,12 +945,14 @@
       <description>Full-Speed USB to Basic UART, SSOP-16</description>
       <fields>
         <field name="CompanyPN">T-ICC-019</field>
+        <field name="Manufacturer Part Number">FT230XS-R</field>
         <field name="Footprint">0_chips:SSOP-16_3.9x4.9mm_P0.635mm</field>
         <field name="Datasheet">https://ftdichip.com/wp-content/uploads/2025/06/DS_FT230X.pdf</field>
         <field name="Description">Full-Speed USB to Basic UART, SSOP-16</field>
       </fields>
       <libsource lib="0_chips" part="FT230XS" description="Full-Speed USB to Basic UART, SSOP-16"/>
       <property name="CompanyPN" value="T-ICC-019"/>
+      <property name="Manufacturer Part Number" value="FT230XS-R"/>
       <property name="Sheetname" value="Nanolink"/>
       <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
       <property name="ki_keywords" value="FTDI USB UART interface converter"/>
@@ -987,12 +989,14 @@
       <description>1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223</description>
       <fields>
         <field name="CompanyPN">T-ICC-020</field>
+        <field name="Manufacturer Part Number">AMS1117-1.8 SOT-223</field>
         <field name="Footprint">0_chips:SOT-223-3_TabPin2</field>
         <field name="Datasheet">http://www.advanced-monolithic.com/pdf/ds1117.pdf</field>
         <field name="Description">1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223</field>
       </fields>
       <libsource lib="0_chips" part="AMS1117-1.8" description="1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223"/>
       <property name="CompanyPN" value="T-ICC-020"/>
+      <property name="Manufacturer Part Number" value="AMS1117-1.8 SOT-223"/>
       <property name="Sheetname" value="Nanolink"/>
       <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
       <property name="ki_keywords" value="linear regulator ldo fixed positive"/>
@@ -1082,6 +1086,7 @@
         <field name="Datasheet">http://www.advanced-monolithic.com/pdf/ds1117.pdf</field>
         <field name="Description">1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223</field>
         <field name="CompanyPN">T-ICC-020</field>
+        <field name="Manufacturer Part Number">AMS1117-1.8 SOT-223</field>
       </fields>
       <pins>
         <pin num="1" name="GND" type="power_in"/>
@@ -1104,6 +1109,7 @@
         <field name="KLC_S4.2_VCC">This is not a power converter chip</field>
         <field name="KLC_S4.2_3V3OUT">This is not a power converter chip</field>
         <field name="CompanyPN">T-ICC-019</field>
+        <field name="Manufacturer Part Number">FT230XS-R</field>
       </fields>
       <pins>
         <pin num="1" name="TXD" type="output"/>

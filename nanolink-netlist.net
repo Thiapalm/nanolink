@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/tmp-kibot-net_sch_print-r1v33ijz/nanolink.kicad_sch")
+		(source "/tmp/tmp-kibot-net_sch_print-kw18i_47/nanolink.kicad_sch")
 		(date "Date")
 		(tool "Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1")
 		(textvar
@@ -2099,6 +2099,8 @@
 				(field
 					(name "CompanyPN") "T-ICC-019")
 				(field
+					(name "Manufacturer Part Number") "FT230XS-R")
+				(field
 					(name "Footprint") "0_chips:SSOP-16_3.9x4.9mm_P0.635mm")
 				(field
 					(name "Datasheet") "https://ftdichip.com/wp-content/uploads/2025/06/DS_FT230X.pdf")
@@ -2113,6 +2115,10 @@
 			(property
 				(name "CompanyPN")
 				(value "T-ICC-019")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "FT230XS-R")
 			)
 			(property
 				(name "Sheetname")
@@ -2201,6 +2207,8 @@
 				(field
 					(name "CompanyPN") "T-ICC-020")
 				(field
+					(name "Manufacturer Part Number") "AMS1117-1.8 SOT-223")
+				(field
 					(name "Footprint") "0_chips:SOT-223-3_TabPin2")
 				(field
 					(name "Datasheet") "http://www.advanced-monolithic.com/pdf/ds1117.pdf")
@@ -2215,6 +2223,10 @@
 			(property
 				(name "CompanyPN")
 				(value "T-ICC-020")
+			)
+			(property
+				(name "Manufacturer Part Number")
+				(value "AMS1117-1.8 SOT-223")
 			)
 			(property
 				(name "Sheetname")
@@ -2395,6 +2407,8 @@
 					(name "Description") "1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223")
 				(field
 					(name "CompanyPN") "T-ICC-020")
+				(field
+					(name "Manufacturer Part Number") "AMS1117-1.8 SOT-223")
 			)
 			(pins
 				(pin
@@ -2439,6 +2453,8 @@
 					(name "KLC_S4.2_3V3OUT") "This is not a power converter chip")
 				(field
 					(name "CompanyPN") "T-ICC-019")
+				(field
+					(name "Manufacturer Part Number") "FT230XS-R")
 			)
 			(pins
 				(pin

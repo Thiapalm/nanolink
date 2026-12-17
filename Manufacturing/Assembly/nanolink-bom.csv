@@ -11,5 +11,5 @@ Row,Quantity Per PCB,References,Value,Datasheet,Footprint,Description,Manufactur
 10,3,R5 R6 R7,330,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,"RESISTOR, 330R, 5%, 1/10W, 0603",,ERJ-3GEYJ331V,,T-RES-004
 11,2,R1 R2,5.1K,https://www.vishay.com/doc?20035,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,"RESISTOR, 5.1K, 1%, 1/3W 0603",,CRCW06035K10FKEC,,M-RES-058
 12,1,S1,MSA-G,https://www.mouser.com/datasheet/2/4/msa_g_data_sheet-3395932.pdf,,Headers & Wire Housings CLOSED TOP .100 GOLD PLATED,,MSA-G,,T-CON-003
-13,1,U2,AMS1117-1.8,http://www.advanced-monolithic.com/pdf/ds1117.pdf,SOT-223-3_TabPin2,"1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223",,,,T-ICC-020
-14,1,U1,FT230XS,https://ftdichip.com/wp-content/uploads/2025/06/DS_FT230X.pdf,SSOP-16_3.9x4.9mm_P0.635mm,"Full-Speed USB to Basic UART, SSOP-16",,,,T-ICC-019
+13,1,U2,AMS1117-1.8,http://www.advanced-monolithic.com/pdf/ds1117.pdf,SOT-223-3_TabPin2,"1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223",,AMS1117-1.8 SOT-223,,T-ICC-020
+14,1,U1,FT230XS,https://ftdichip.com/wp-content/uploads/2025/06/DS_FT230X.pdf,SSOP-16_3.9x4.9mm_P0.635mm,"Full-Speed USB to Basic UART, SSOP-16",,FT230XS-R,,T-ICC-019
