@@ -1,15 +1,15 @@
-Row,Quantity Per PCB,References,Value,Datasheet,Footprint,Description,Manufacturer,Manufacturer Part Number,Supplier Part Number
-1,1,C1,${SIM.PARAMS},https://datasheets.kyocera-avx.com/cx5r-KGM.pdf,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,"capacitor, 10uF, 0603, X5R, 6.3V",,06036D106MAT2A,
-2,2,C2 C3,${SIM.PARAMS},https://www.digikey.com/en/products/detail/taiyo-yuden/EMK107ABJ475KA-T/2573873,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,"capacitor, 4.7uF, 0603, X5R, 16V",,EMK107ABJ475KA-T,
-3,1,C4,${SIM.PARAMS},https://www.mouser.com/datasheet/2/210/WTC_MLCC_General_Purpose-1534899.pdf,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,"capacitor, 100nF, 0805, X7R, 50V, ceramic",,0805B104K500CT,
-4,1,D2,Green,https://br.mouser.com/datasheet/2/244/LUMX_S_A0010422453_1-2552044.pdf,LED_0603_1608Metric,"LED Green, 0603, 2.2V, 20mA",,SML-LX0603GW-TR,
-5,1,D1,SP0502BAHT,http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf,SOT-23,"TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package",,SP0502BAHT,
-6,2,D3 D4,yellow,https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf,LED_0603_1608Metric,"LED Yellow, 0603",,LTST-C191KSKT,
-7,3,J1 J2 J3,1x3 pin vertical,https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_agilbrick_2_54mm_btb_header_g800.pdf,PinHeader_1x03_P2.54mm_Vertical,"Headers & Wire Housings Pin Header 2.54mm Pitch STR DIP,1x3Pin,G/F,LCP,8.08mm*2.54mm*3.18mm,Color-Black USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)",GCT,G800LR305018EU,
-8,2,L1 L2,330R,https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf?ref_disty=mouser,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,"ferrite, 220R, 2.5A, 0805",,MPZ2012S331AT000,
-9,2,R3 R4,33,https://www.vishay.com/doc?20035,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,"RESISTOR, 33R, 1%, 1/10W 0603",,CRCW060333R0FKEA,
-10,3,R5 R6 R7,330,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,"RESISTOR, 330R, 5%, 1/10W, 0603",,ERJ-3GEYJ331V,
-11,2,R1 R2,5.1K,https://www.vishay.com/doc?20035,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,"RESISTOR, 5.1K, 1%, 1/3W 0603",,CRCW06035K10FKEC,
-12,1,S1,MSA-G,https://www.mouser.com/datasheet/2/4/msa_g_data_sheet-3395932.pdf,,Headers & Wire Housings CLOSED TOP .100 GOLD PLATED,,MSA-G,
-13,1,U2,AMS1117-1.8,http://www.advanced-monolithic.com/pdf/ds1117.pdf,SOT-223-3_TabPin2,"1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223",,,
-14,1,U1,FT230XS,https://ftdichip.com/wp-content/uploads/2025/06/DS_FT230X.pdf,SSOP-16_3.9x4.9mm_P0.635mm,"Full-Speed USB to Basic UART, SSOP-16",,,
+Row,Quantity Per PCB,References,Value,Datasheet,Footprint,Description,Manufacturer,Manufacturer Part Number,Supplier Part Number,CompanyPN
+1,1,C1,${SIM.PARAMS},https://datasheets.kyocera-avx.com/cx5r-KGM.pdf,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,"capacitor, 10uF, 0603, X5R, 6.3V",,06036D106MAT2A,,T-CAP-010
+2,2,C2 C3,${SIM.PARAMS},https://www.digikey.com/en/products/detail/taiyo-yuden/EMK107ABJ475KA-T/2573873,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,"capacitor, 4.7uF, 0603, X5R, 16V",,EMK107ABJ475KA-T,,T-CAP-008
+3,1,C4,${SIM.PARAMS},https://www.mouser.com/datasheet/2/210/WTC_MLCC_General_Purpose-1534899.pdf,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,"capacitor, 100nF, 0805, X7R, 50V, ceramic",,0805B104K500CT,,T-CAP-004
+4,1,D2,Green,https://br.mouser.com/datasheet/2/244/LUMX_S_A0010422453_1-2552044.pdf,LED_0603_1608Metric,"LED Green, 0603, 2.2V, 20mA",,SML-LX0603GW-TR,,T-LED-002
+5,1,D1,SP0502BAHT,http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf,SOT-23,"TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package",,SP0502BAHT,,T-DIO-001
+6,2,D3 D4,yellow,https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf,LED_0603_1608Metric,"LED Yellow, 0603",,LTST-C191KSKT,,
+7,3,J1 J2 J3,1x3 pin vertical,https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/boardwiretoboard/bwb_agilbrick_2_54mm_btb_header_g800.pdf,PinHeader_1x03_P2.54mm_Vertical,"Headers & Wire Housings Pin Header 2.54mm Pitch STR DIP,1x3Pin,G/F,LCP,8.08mm*2.54mm*3.18mm,Color-Black USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)",GCT,G800LR305018EU,,T-CON-011
+8,2,L1 L2,330R,https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf?ref_disty=mouser,R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,"ferrite, 220R, 2.5A, 0805",,MPZ2012S331AT000,,T-FER-001
+9,2,R3 R4,33,https://www.vishay.com/doc?20035,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,"RESISTOR, 33R, 1%, 1/10W 0603",,CRCW060333R0FKEA,,T-RES-004
+10,3,R5 R6 R7,330,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,"RESISTOR, 330R, 5%, 1/10W, 0603",,ERJ-3GEYJ331V,,T-RES-004
+11,2,R1 R2,5.1K,https://www.vishay.com/doc?20035,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,"RESISTOR, 5.1K, 1%, 1/3W 0603",,CRCW06035K10FKEC,,M-RES-058
+12,1,S1,MSA-G,https://www.mouser.com/datasheet/2/4/msa_g_data_sheet-3395932.pdf,,Headers & Wire Housings CLOSED TOP .100 GOLD PLATED,,MSA-G,,T-CON-003
+13,1,U2,AMS1117-1.8,http://www.advanced-monolithic.com/pdf/ds1117.pdf,SOT-223-3_TabPin2,"1A Low Dropout regulator, positive, 1.8V fixed output, SOT-223",,,,T-ICC-020
+14,1,U1,FT230XS,https://ftdichip.com/wp-content/uploads/2025/06/DS_FT230X.pdf,SSOP-16_3.9x4.9mm_P0.635mm,"Full-Speed USB to Basic UART, SSOP-16",,,,T-ICC-019
