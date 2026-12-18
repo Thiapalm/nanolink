@@ -76,7 +76,104 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|117843814|123549574|a2ae5e70-f72d-44e0-a8e0-7ae1d46b3967|d7a20b83-85fc-449d-844c-6dfccff40d62",
+          ""
+        ],
+        [
+          "courtyards_overlap|149151141|106442192|1b63178e-9eb3-4af9-bbc4-ce62e93cdb0a|8b2ed2aa-b784-4c8b-abba-1156d3cc9170",
+          ""
+        ],
+        [
+          "courtyards_overlap|149177548|123493508|758269d2-622d-48ac-87f1-e36dd6324165|bc8e2dc1-b9a6-46bd-800a-77af4fa87a74",
+          ""
+        ],
+        [
+          "courtyards_overlap|151246464|120457516|2de04dc5-697e-4568-bff1-765c6d290595|758269d2-622d-48ac-87f1-e36dd6324165",
+          ""
+        ],
+        [
+          "courtyards_overlap|151513221|109425000|2de04dc5-697e-4568-bff1-765c6d290595|8b2ed2aa-b784-4c8b-abba-1156d3cc9170",
+          ""
+        ],
+        [
+          "hole_clearance|119000000|112100000|ef01553d-d4f4-40ad-849c-e9745f02cedf|0c402828-18b0-4bc3-93dc-17a1722d1465",
+          ""
+        ],
+        [
+          "hole_clearance|119000000|117900000|7a219585-aefe-4382-b4b0-38d7ea95e705|709e7383-1a5d-4081-897a-6fcd45877afc",
+          ""
+        ],
+        [
+          "silk_edge_clearance|113500000|110530000|a22ae05d-0add-4765-afc2-955eb88107e0|49adabb0-7a88-46ac-b3ce-6f9fd473459b",
+          ""
+        ],
+        [
+          "silk_edge_clearance|113500000|119470000|a22ae05d-0add-4765-afc2-955eb88107e0|682a3e1f-094f-412a-8c53-9f1d4fb804c3",
+          ""
+        ],
+        [
+          "silk_edge_clearance|153500000|109810000|d1d5c1a5-e826-4506-ada4-f8815ba784a0|e73cd964-6561-4d98-b585-088d158e2948",
+          ""
+        ],
+        [
+          "silk_edge_clearance|153500000|112460000|d1d5c1a5-e826-4506-ada4-f8815ba784a0|e0b6c79f-e092-499b-b309-c6c3fcd9fcf8",
+          ""
+        ],
+        [
+          "silk_edge_clearance|153500000|115000000|d1d5c1a5-e826-4506-ada4-f8815ba784a0|6735d4be-a8df-4d99-b009-bf5b0a92257d",
+          ""
+        ],
+        [
+          "silk_edge_clearance|153500000|117540000|d1d5c1a5-e826-4506-ada4-f8815ba784a0|654f9c54-6a64-4219-8c75-1effdbe51c4d",
+          ""
+        ],
+        [
+          "solder_mask_bridge|119000000|112100000|ef01553d-d4f4-40ad-849c-e9745f02cedf|7521ee5c-840f-4d3d-bc42-32bf84e2c8db",
+          ""
+        ],
+        [
+          "solder_mask_bridge|119000000|112900000|7521ee5c-840f-4d3d-bc42-32bf84e2c8db|0ee024f6-55da-46ae-b1ab-2c0104c5637d",
+          ""
+        ],
+        [
+          "solder_mask_bridge|119000000|113600000|889a295a-2e0e-4660-9c8b-b873e65c58cf|0ee024f6-55da-46ae-b1ab-2c0104c5637d",
+          ""
+        ],
+        [
+          "solder_mask_bridge|119000000|113900000|889a295a-2e0e-4660-9c8b-b873e65c58cf|1c019ad2-5ad2-4a6d-b7ae-efdbe1a6ad06",
+          ""
+        ],
+        [
+          "solder_mask_bridge|119000000|114600000|e46429c1-defb-45a6-97f9-22938943d6cd|1c019ad2-5ad2-4a6d-b7ae-efdbe1a6ad06",
+          ""
+        ],
+        [
+          "solder_mask_bridge|119000000|114900000|e46429c1-defb-45a6-97f9-22938943d6cd|460a93d4-644c-490d-b9f2-a5b54aded662",
+          ""
+        ],
+        [
+          "solder_mask_bridge|119000000|115400000|460a93d4-644c-490d-b9f2-a5b54aded662|8e1e08f1-72b3-4939-8f91-f2f88823c98a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|119000000|116100000|5c3cdc80-76b6-4885-a064-396caa79eb93|8e1e08f1-72b3-4939-8f91-f2f88823c98a",
+          ""
+        ],
+        [
+          "solder_mask_bridge|119000000|116400000|5c3cdc80-76b6-4885-a064-396caa79eb93|270a17d3-327c-44ac-8c5c-418df7ac7741",
+          ""
+        ],
+        [
+          "solder_mask_bridge|119000000|117100000|76fde46d-1c60-4ef3-97f9-67065befc563|270a17d3-327c-44ac-8c5c-418df7ac7741",
+          ""
+        ],
+        [
+          "solder_mask_bridge|119000000|117900000|7a219585-aefe-4382-b4b0-38d7ea95e705|76fde46d-1c60-4ef3-97f9-67065befc563",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -561,7 +658,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.28,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2032,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -580,7 +676,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -599,7 +694,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -618,7 +712,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -637,7 +730,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.2,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -656,7 +748,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -675,7 +766,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -694,7 +784,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -713,7 +802,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -732,7 +820,6 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.28,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2032,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -1095,28 +1182,28 @@
     ]
   ],
   "text_variables": {
-    "ASSEMBLY_NOTES": "ASSEMBLY NOTES (UNLESS OTHERWISE SPECIFIED)\n\n1)\tDO NOT POPULATE PARTS ARE MARKED WITH A RED CROSS.\n\n2)\tDO NOT POPULATE PARTS ARE NOT PRESENT IN THE BOM.\n\n3)\tIF CONFLICTING INFORMATION IS FOUND BETWEEN THE ASSEMBLY\n\tFILE AND BOM, BOM SHOULD BE USED AS THE MAIN SOURCE.\n\n4)\tCONFORMAL COATING IS NOT REQUIRED.\n\n5)\tDOT IDENTIFIES PIN #1 LOCATION AND DEVICE ORIENTATION\n\tWHEN VIEWED FROM THE TOP.",
-    "BOARD_NAME": "Nanolink",
-    "COMPANY": "Palmieri Studios",
-    "DESIGNER": "Thiago Palmieri",
-    "FABRICATION_NOTES": "FABRICATION NOTES (UNLESS OTHERWISE SPECIFIED)\n\n1)\tFABRICATE PER IPC-6012A CLASS 2.\n\n2)\tOUTLINE DEFINED IN SEPARATE GERBER FILE WITH\n\t\"Edge_Cuts.GBR\" SUFFIX.\n\n\tDIMENSIONS OF CIRCUMSCRIBED RECTANGLE SHOWN ON THIS\n\tDRAWING FOR REFERENCE ONLY.\n\n3)\tSEE SEPARATE DRILL FILES WITH \".DRL\" SUFFIX \n\tFOR HOLE LOCATIONS.\n\n\tSELECTED HOLE LOCATIONS SHOWN ON THIS DRAWING \n\tFOR REFERENCE ONLY.\n\n4)\tSURFACE FINISH: IMMERSION GOLD\n\n5)\tSOLDERMASK ON BOTH SIDES OF THE BOARD SHALL \n\tBE LPI, COLOR BLACK.\n\n6)\tSILKSCREEN LEGEND TO BE APPLIED PER LAYER \n\tSTACKUP USING YELLOW NON-CONDUCTIVE EPOXY INK.\n\n7)\tALL VIAS ARE TENTED ON BOTH SIDES UNLESS \n\tSOLDERMASK IS OPENED IN THE GERBER FILES.\n\n8)\tVENDOR SHOULD FOLLOW RoHS COMPLIANT PROCESS \n\tAND Pb FREE FOR MANUFACTURING\n\n9)\tPCB MATERIAL REQUIREMENTS:\n\n\tA.\tFLAMMABILITY RATING MUST MEET OR EXCEED \n\t\tUL94V-0 REQUIREMENTS.\n\tB.\tTg 170 C OR EQUIVALENT.\n\tC.\tEQUIVALENT MATERIAL SHALL BE RoHS COMPLIANT, \n\t\tHALOGEN FREE AND APPROVED BY COMPANY.\n\n10)\tDESIGN GEOMETRY MINIMUM FEATURE SIZES:\n\n\tBOARD SIZE\t\t\t\t40.000 × 20.000 mm\n\tBOARD THICKNESS\t\t1.660 mm\n\tTRACE WIDTH\t\t\t0.200 mm\n\tTRACE TO TRACE\t\t0.200 mm\n\tMIN. HOLE (PTH)\t\t\t0.600 mm\n\tMIN. HOLE (NPTH)\t\t0.650 mm\n\tANNULAR RING\t\t\t0.200 mm\n\tCOPPER TO HOLE\t\t0.254 mm\n\tCOPPER TO EDGE\t\t0.250 mm\n\tHOLE TO HOLE\t\t\t0.254 mm\n\n11)\tREFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.\n\n12)\tCONFIRM SPACE WIDTHS AND SPACINGS.",
-    "GIT_HASH_PCB": "aa6c972",
-    "GIT_HASH_SCH": "1330622",
-    "GIT_URL": "https://github.com/Thiapalm/nanolink.git",
-    "PROJECT_NAME": "Nanolink",
+    "ASSEMBLY_NOTES": "ASSEMBLY NOTES",
+    "BOARD_NAME": "Board Name",
+    "COMPANY": "Company",
+    "DESIGNER": "Author",
+    "FABRICATION_NOTES": "FABRICATION NOTES",
+    "GIT_HASH_PCB": "",
+    "GIT_HASH_SCH": "",
+    "GIT_URL": "",
+    "PROJECT_NAME": "Project Name",
     "RELEASE_BODY_1.0.0": "",
     "RELEASE_BODY_1.0.1": "",
     "RELEASE_BODY_1.0.2": "",
     "RELEASE_BODY_1.1.0": "",
-    "RELEASE_BODY_UNRELEASED": "Version Unreleased not found.",
-    "RELEASE_DATE": "18-Dec-2026",
-    "RELEASE_DATE_NUM": "2026-12-18",
+    "RELEASE_BODY_UNRELEASED": "",
+    "RELEASE_DATE": "DD-MMM-YYYY",
+    "RELEASE_DATE_NUM": "YYYY-MM-DD",
     "RELEASE_TITLE_1.0.0": "",
     "RELEASE_TITLE_1.0.1": "",
     "RELEASE_TITLE_1.0.2": "",
     "RELEASE_TITLE_1.1.0": "",
-    "RELEASE_TITLE_UNRELEASED": "Version Unreleased not found.",
-    "REVISION": "+ (Unreleased)",
+    "RELEASE_TITLE_UNRELEASED": "",
+    "REVISION": "",
     "SHEET_NAME_1": "Cover Page",
     "SHEET_NAME_10": "......................................",
     "SHEET_NAME_11": "......................................",
@@ -1157,7 +1244,7 @@
     "SHEET_NAME_7": "......................................",
     "SHEET_NAME_8": "......................................",
     "SHEET_NAME_9": "......................................",
-    "VARIANT": "PRELIMINARY"
+    "VARIANT": ""
   },
   "tuning_profiles": {
     "meta": {
