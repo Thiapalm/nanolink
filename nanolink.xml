@@ -64,9 +64,9 @@
 	BOARD THICKNESS		1.660 mm
 	TRACE WIDTH			0.200 mm
 	TRACE TO TRACE		0.200 mm
-	MIN. HOLE (PTH)			0.600 mm
+	MIN. HOLE (PTH)			0.250 mm
 	MIN. HOLE (NPTH)		0.650 mm
-	ANNULAR RING			0.200 mm
+	ANNULAR RING			0.150 mm
 	COPPER TO HOLE		0.254 mm
 	COPPER TO EDGE		0.250 mm
 	HOLE TO HOLE			0.254 mm
@@ -74,7 +74,7 @@
 11)	REFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.
 
 12)	CONFIRM SPACE WIDTHS AND SPACINGS.</textvar>
-    <textvar name="GIT_HASH_PCB">aa6c972</textvar>
+    <textvar name="GIT_HASH_PCB">5e757f9</textvar>
     <textvar name="GIT_HASH_SCH">1330622</textvar>
     <textvar name="GIT_URL">https://github.com/Thiapalm/nanolink.git</textvar>
     <textvar name="PROJECT_NAME">Nanolink</textvar>
@@ -565,10 +565,10 @@
     </comp>
     <comp ref="H1">
       <value>MountingHole</value>
-      <footprint>MountingHole:MountingHole_3mm</footprint>
+      <footprint>MountingHole:MountingHole_2.1mm</footprint>
       <description>Mounting Hole without connection</description>
       <fields>
-        <field name="Footprint">MountingHole:MountingHole_3mm</field>
+        <field name="Footprint">MountingHole:MountingHole_2.1mm</field>
         <field name="Datasheet"/>
         <field name="Description">Mounting Hole without connection</field>
       </fields>
@@ -580,6 +580,75 @@
       <property name="ki_fp_filters" value="MountingHole*"/>
       <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
       <tstamps>5db22ceb-a89f-4bb6-b72f-be4bb725d2ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_2.1mm</footprint>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_2.1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>b4466865-f1e4-49ef-8503-8cce6064de33</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_2.1mm</footprint>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_2.1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>ae2b5222-a077-49af-b1d6-0be0bb26daf0</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>MountingHole</value>
+      <footprint>MountingHole:MountingHole_2.1mm</footprint>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_2.1mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Sheetname" value="Nanolink"/>
+      <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>d0140b09-522a-4c45-b469-a41a723382a6</tstamps>
       <units>
         <unit name="A">
           <pins/>

@@ -1,6 +1,6 @@
 Testpoint Ref.,Net,Net Class,X,Y,Side,Pad Type,Value,Footprint
-TP1,GND,GND,63.5000,-0.9000,top,SMT,TestPoint,TestPoint_Pad_1.0x1.0mm
-TP2,+5V,Power 5V,70.1000,-0.9000,top,SMT,TestPoint,TestPoint_Pad_1.0x1.0mm
-TP3,VCC,Default,72.3000,-0.9000,top,SMT,TestPoint,TestPoint_Pad_1.0x1.0mm
-TP4,+3.3V,Default,67.9000,-0.9000,top,SMT,TestPoint,TestPoint_Pad_1.0x1.0mm
-TP5,+1V8,Default,65.7000,-0.9000,top,SMT,TestPoint,TestPoint_Pad_1.0x1.0mm
+TP1,GND,GND,63.0000,-5.5000,top,SMT,TestPoint,TestPoint_Pad_1.0x1.0mm
+TP2,+5V,Power 5V,68.5000,-5.5000,top,SMT,TestPoint,TestPoint_Pad_1.0x1.0mm
+TP3,VCC,Default,78.5000,-13.1000,top,SMT,TestPoint,TestPoint_Pad_1.0x1.0mm
+TP4,+3.3V,Default,80.6900,-11.6200,top,SMT,TestPoint,TestPoint_Pad_1.0x1.0mm
+TP5,+1V8,Default,71.3000,-15.8000,top,SMT,TestPoint,TestPoint_Pad_1.0x1.0mm

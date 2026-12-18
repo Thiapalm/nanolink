@@ -1,0 +1,5 @@
+Count,Hole Size,Plated,Hole Shape,Drill Layer Pair,Hole Type
+21,0.25mm (9.84mils),PTH,Round,"L1 (Sig, PWR) - L2 (Sig, PWR)",Via
+4,0.60mm (23.62mils),PTH,Slot,"L1 (Sig, PWR) - L2 (Sig, PWR)",Pad
+7,1.00mm (39.37mils),PTH,Round,"L1 (Sig, PWR) - L2 (Sig, PWR)",Pad
+Total 32,,,,,
