@@ -1,12 +1,11 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/tmp-kibot-net_sch_print-kw18i_47/nanolink.kicad_sch")
+		(source "/tmp/tmp-kibot-net_sch_print-pairk0kb/nanolink.kicad_sch")
 		(date "Date")
 		(tool "Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1")
 		(textvar
-			(name "ASSEMBLY_NOTES")
-		)
+			(name "ASSEMBLY_NOTES") "ASSEMBLY NOTES (UNLESS OTHERWISE SPECIFIED)\n\n1)	DO NOT POPULATE PARTS ARE MARKED WITH A RED CROSS.\n\n2)	DO NOT POPULATE PARTS ARE NOT PRESENT IN THE BOM.\n\n3)	IF CONFLICTING INFORMATION IS FOUND BETWEEN THE ASSEMBLY\n	FILE AND BOM, BOM SHOULD BE USED AS THE MAIN SOURCE.\n\n4)	CONFORMAL COATING IS NOT REQUIRED.\n\n5)	DOT IDENTIFIES PIN #1 LOCATION AND DEVICE ORIENTATION\n	WHEN VIEWED FROM THE TOP.")
 		(textvar
 			(name "BOARD_NAME") "Nanolink")
 		(textvar
@@ -14,10 +13,9 @@
 		(textvar
 			(name "DESIGNER") "Thiago Palmieri")
 		(textvar
-			(name "FABRICATION_NOTES")
-		)
+			(name "FABRICATION_NOTES") "FABRICATION NOTES (UNLESS OTHERWISE SPECIFIED)\n\n1)	FABRICATE PER IPC-6012A CLASS 2.\n\n2)	OUTLINE DEFINED IN SEPARATE GERBER FILE WITH\n	\"Edge_Cuts.GBR\" SUFFIX.\n\n	DIMENSIONS OF CIRCUMSCRIBED RECTANGLE SHOWN ON THIS\n	DRAWING FOR REFERENCE ONLY.\n\n3)	SEE SEPARATE DRILL FILES WITH \".DRL\" SUFFIX \n	FOR HOLE LOCATIONS.\n\n	SELECTED HOLE LOCATIONS SHOWN ON THIS DRAWING \n	FOR REFERENCE ONLY.\n\n4)	SURFACE FINISH: IMMERSION GOLD\n\n5)	SOLDERMASK ON BOTH SIDES OF THE BOARD SHALL \n	BE LPI, COLOR BLACK.\n\n6)	SILKSCREEN LEGEND TO BE APPLIED PER LAYER \n	STACKUP USING YELLOW NON-CONDUCTIVE EPOXY INK.\n\n7)	ALL VIAS ARE TENTED ON BOTH SIDES UNLESS \n	SOLDERMASK IS OPENED IN THE GERBER FILES.\n\n8)	VENDOR SHOULD FOLLOW RoHS COMPLIANT PROCESS \n	AND Pb FREE FOR MANUFACTURING\n\n9)	PCB MATERIAL REQUIREMENTS:\n\n	A.	FLAMMABILITY RATING MUST MEET OR EXCEED \n		UL94V-0 REQUIREMENTS.\n	B.	Tg 170 C OR EQUIVALENT.\n	C.	EQUIVALENT MATERIAL SHALL BE RoHS COMPLIANT, \n		HALOGEN FREE AND APPROVED BY COMPANY.\n\n10)	DESIGN GEOMETRY MINIMUM FEATURE SIZES:\n\n	BOARD SIZE				40.000 × 20.000 mm\n	BOARD THICKNESS		1.660 mm\n	TRACE WIDTH			0.200 mm\n	TRACE TO TRACE		0.200 mm\n	MIN. HOLE (PTH)			0.600 mm\n	MIN. HOLE (NPTH)		0.650 mm\n	ANNULAR RING			0.200 mm\n	COPPER TO HOLE		0.254 mm\n	COPPER TO EDGE		0.250 mm\n	HOLE TO HOLE			0.254 mm\n\n11)	REFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.\n\n12)	CONFIRM SPACE WIDTHS AND SPACINGS.")
 		(textvar
-			(name "GIT_HASH_PCB") "c1446a9")
+			(name "GIT_HASH_PCB") "aa6c972")
 		(textvar
 			(name "GIT_HASH_SCH") "1330622")
 		(textvar
@@ -39,9 +37,9 @@
 		(textvar
 			(name "RELEASE_BODY_UNRELEASED") "Version Unreleased not found.")
 		(textvar
-			(name "RELEASE_DATE") "17-Dec-2026")
+			(name "RELEASE_DATE") "18-Dec-2026")
 		(textvar
-			(name "RELEASE_DATE_NUM") "2026-12-17")
+			(name "RELEASE_DATE_NUM") "2026-12-18")
 		(textvar
 			(name "RELEASE_TITLE_1.0.0")
 		)
@@ -139,7 +137,7 @@
 		(textvar
 			(name "SHEET_NAME_9") "......................................")
 		(textvar
-			(name "VARIANT") "DRAFT")
+			(name "VARIANT") "PRELIMINARY")
 		(sheet
 			(number "1")
 			(name "/")
@@ -398,6 +396,8 @@
 				(field
 					(name "Manufacturer Part Number") "06036D106MAT2A")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder")
 				(field
 					(name "Datasheet") "https://datasheets.kyocera-avx.com/cx5r-KGM.pdf")
@@ -424,6 +424,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "06036D106MAT2A")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -472,6 +476,8 @@
 				(field
 					(name "Manufacturer Part Number") "EMK107ABJ475KA-T")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder")
 				(field
 					(name "Datasheet") "https://www.digikey.com/en/products/detail/taiyo-yuden/EMK107ABJ475KA-T/2573873")
@@ -498,6 +504,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "EMK107ABJ475KA-T")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -546,6 +556,8 @@
 				(field
 					(name "Manufacturer Part Number") "EMK107ABJ475KA-T")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder")
 				(field
 					(name "Datasheet") "https://www.digikey.com/en/products/detail/taiyo-yuden/EMK107ABJ475KA-T/2573873")
@@ -572,6 +584,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "EMK107ABJ475KA-T")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -622,6 +638,8 @@
 				(field
 					(name "Manufacturer Part Number") "0805B104K500CT")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 				(field
 					(name "Datasheet") "https://www.mouser.com/datasheet/2/210/WTC_MLCC_General_Purpose-1534899.pdf")
@@ -652,6 +670,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "0805B104K500CT")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -696,6 +718,8 @@
 				(field
 					(name "CompanyPN") "T-DIO-001")
 				(field
+					(name "KiLib_Generator") "package/gullwing")
+				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
 				(field
 					(name "Datasheet") "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf")
@@ -714,6 +738,10 @@
 			(property
 				(name "CompanyPN")
 				(value "T-DIO-001")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "package/gullwing")
 			)
 			(property
 				(name "Sheetname")
@@ -771,6 +799,8 @@
 				(field
 					(name "Manufacturer Part Number") "SML-LX0603GW-TR")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
 				(field
 					(name "Datasheet") "https://br.mouser.com/datasheet/2/244/LUMX_S_A0010422453_1-2552044.pdf")
@@ -801,6 +831,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "SML-LX0603GW-TR")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -851,6 +885,8 @@
 				(field
 					(name "CompanyPN") "T-LED-006")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
 				(field
 					(name "Datasheet") "https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf")
@@ -881,6 +917,10 @@
 			(property
 				(name "CompanyPN")
 				(value "T-LED-006")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -931,6 +971,8 @@
 				(field
 					(name "CompanyPN") "T-LED-006")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
 				(field
 					(name "Datasheet") "https://br.mouser.com/datasheet/2/239/LTST_C191KSKT-1141271.pdf")
@@ -961,6 +1003,10 @@
 			(property
 				(name "CompanyPN")
 				(value "T-LED-006")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -1000,6 +1046,8 @@
 			(description "Fiducial Marker")
 			(fields
 				(field
+					(name "KiLib_Generator") "fiducial")
+				(field
 					(name "Footprint") "Fiducial:Fiducial_0.5mm_Mask1mm")
 				(field
 					(name "Datasheet")
@@ -1011,6 +1059,10 @@
 				(lib "0_helpers")
 				(part "Fiducial")
 				(description "Fiducial Marker")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "fiducial")
 			)
 			(property
 				(name "Sheetname")
@@ -1050,6 +1102,8 @@
 			(description "Fiducial Marker")
 			(fields
 				(field
+					(name "KiLib_Generator") "fiducial")
+				(field
 					(name "Footprint") "Fiducial:Fiducial_0.5mm_Mask1mm")
 				(field
 					(name "Datasheet")
@@ -1061,6 +1115,10 @@
 				(lib "0_helpers")
 				(part "Fiducial")
 				(description "Fiducial Marker")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "fiducial")
 			)
 			(property
 				(name "Sheetname")
@@ -1100,6 +1158,8 @@
 			(description "Fiducial Marker")
 			(fields
 				(field
+					(name "KiLib_Generator") "fiducial")
+				(field
 					(name "Footprint") "Fiducial:Fiducial_0.5mm_Mask1mm")
 				(field
 					(name "Datasheet")
@@ -1111,6 +1171,10 @@
 				(lib "0_helpers")
 				(part "Fiducial")
 				(description "Fiducial Marker")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "fiducial")
 			)
 			(property
 				(name "Sheetname")
@@ -1144,6 +1208,62 @@
 			)
 		)
 		(comp
+			(ref "H1")
+			(value "MountingHole")
+			(footprint "MountingHole:MountingHole_3mm")
+			(description "Mounting Hole without connection")
+			(fields
+				(field
+					(name "KiLib_Generator") "mounting_hardware/mounting_hole")
+				(field
+					(name "Footprint") "MountingHole:MountingHole_3mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+			(libsource
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "mounting_hardware/mounting_hole")
+			)
+			(property
+				(name "Sheetname")
+				(value "Nanolink")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Section A - Nanolink.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "ki_keywords")
+				(value "mounting hole")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "MountingHole*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Nanolink/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/")
+			)
+			(tstamps "5db22ceb-a89f-4bb6-b72f-be4bb725d2ff")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
 			(ref "J1")
 			(value "1x3 pin vertical")
 			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
@@ -1155,6 +1275,8 @@
 				)
 				(field
 					(name "Manufacturer Part Number") "G800LR305018EU")
+				(field
+					(name "KiLib_Generator") "connector/pin_header_socket")
 				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
 				(field
@@ -1174,6 +1296,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "G800LR305018EU")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "connector/pin_header_socket")
 			)
 			(property
 				(name "Sheetname")
@@ -1352,6 +1478,8 @@
 			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(fields
 				(field
+					(name "KiLib_Generator") "connector/pin_header_socket")
+				(field
 					(name "Footprint") "0_connectors:PinHeader_1x04_P2.54mm_Horizontal")
 				(field
 					(name "Datasheet")
@@ -1363,6 +1491,10 @@
 				(lib "0_connectors")
 				(part "Conn_01x04")
 				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "connector/pin_header_socket")
 			)
 			(property
 				(name "Sheetname")
@@ -1417,6 +1549,8 @@
 				(field
 					(name "Manufacturer Part Number") "MPZ2012S331AT000")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
 				(field
 					(name "Datasheet") "https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf?ref_disty=mouser")
@@ -1435,6 +1569,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "MPZ2012S331AT000")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -1479,6 +1617,8 @@
 				(field
 					(name "Manufacturer Part Number") "MPZ2012S331AT000")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder")
 				(field
 					(name "Datasheet") "https://product.tdk.com/system/files/dam/doc/product/emc/emc/beads/catalog/beads_commercial_power_mpz2012_en.pdf?ref_disty=mouser")
@@ -1497,6 +1637,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "MPZ2012S331AT000")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -1547,6 +1691,8 @@
 				(field
 					(name "Manufacturer Part Number") "CRCW06035K10FKEC")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder")
 				(field
 					(name "Datasheet") "https://www.vishay.com/doc?20035")
@@ -1577,6 +1723,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "CRCW06035K10FKEC")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -1627,6 +1777,8 @@
 				(field
 					(name "Manufacturer Part Number") "CRCW06035K10FKEC")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder")
 				(field
 					(name "Datasheet") "https://www.vishay.com/doc?20035")
@@ -1657,6 +1809,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "CRCW06035K10FKEC")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -1707,6 +1863,8 @@
 				(field
 					(name "Manufacturer Part Number") "CRCW060333R0FKEA")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder")
 				(field
 					(name "Datasheet") "https://www.vishay.com/doc?20035")
@@ -1737,6 +1895,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "CRCW060333R0FKEA")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -1787,6 +1949,8 @@
 				(field
 					(name "Manufacturer Part Number") "CRCW060333R0FKEA")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder")
 				(field
 					(name "Datasheet") "https://www.vishay.com/doc?20035")
@@ -1817,6 +1981,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "CRCW060333R0FKEA")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -1867,6 +2035,8 @@
 				(field
 					(name "CompanyPN") "T-RES-004")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder")
 				(field
 					(name "Datasheet") "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf")
@@ -1897,6 +2067,10 @@
 			(property
 				(name "CompanyPN")
 				(value "T-RES-004")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -1947,6 +2121,8 @@
 				(field
 					(name "CompanyPN") "T-RES-004")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder")
 				(field
 					(name "Datasheet") "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf")
@@ -1977,6 +2153,10 @@
 			(property
 				(name "CompanyPN")
 				(value "T-RES-004")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -2027,6 +2207,8 @@
 				(field
 					(name "CompanyPN") "T-RES-004")
 				(field
+					(name "KiLib_Generator") "SMD_2terminal_chip_molded")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder")
 				(field
 					(name "Datasheet") "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C301.pdf")
@@ -2057,6 +2239,10 @@
 			(property
 				(name "CompanyPN")
 				(value "T-RES-004")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "SMD_2terminal_chip_molded")
 			)
 			(property
 				(name "Sheetname")
@@ -2090,6 +2276,261 @@
 			)
 		)
 		(comp
+			(ref "TP1")
+			(value "TestPoint")
+			(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.0x1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "Nanolink")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Section A - Nanolink.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Nanolink/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/")
+			)
+			(tstamps "58cce6b4-4fb7-42fd-bf58-06fa38918a74")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP2")
+			(value "TestPoint")
+			(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.0x1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "Nanolink")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Section A - Nanolink.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Nanolink/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/")
+			)
+			(tstamps "af113340-45d2-4d21-8a17-b5f4ad809f69")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP3")
+			(value "TestPoint")
+			(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.0x1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "Nanolink")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Section A - Nanolink.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Nanolink/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/")
+			)
+			(tstamps "1a193299-cb89-4b55-9161-f48b8517d7fb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP4")
+			(value "TestPoint")
+			(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.0x1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "Nanolink")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Section A - Nanolink.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Nanolink/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/")
+			)
+			(tstamps "20117a2c-4fda-405f-889a-1a86fca9d0ba")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP5")
+			(value "TestPoint")
+			(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.0x1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "Nanolink")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Section A - Nanolink.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/Project Architecture/Nanolink/")
+				(tstamps "/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/")
+			)
+			(tstamps "91c7289a-dce2-4fd9-9ae3-ee7ca3a001af")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "U1")
 			(value "FT230XS")
 			(footprint "0_chips:SSOP-16_3.9x4.9mm_P0.635mm")
@@ -2100,6 +2541,8 @@
 					(name "CompanyPN") "T-ICC-019")
 				(field
 					(name "Manufacturer Part Number") "FT230XS-R")
+				(field
+					(name "KiLib_Generator") "package/gullwing")
 				(field
 					(name "Footprint") "0_chips:SSOP-16_3.9x4.9mm_P0.635mm")
 				(field
@@ -2119,6 +2562,10 @@
 			(property
 				(name "Manufacturer Part Number")
 				(value "FT230XS-R")
+			)
+			(property
+				(name "KiLib_Generator")
+				(value "package/gullwing")
 			)
 			(property
 				(name "Sheetname")
@@ -3056,8 +3503,69 @@
 				)
 			)
 		)
+		(libpart
+			(lib "Connector")
+			(part "TestPoint")
+			(description "test point")
+			(footprints
+				(fp "Pin*")
+				(fp "Test*")
+			)
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TestPoint")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Mechanical")
+			(part "MountingHole")
+			(description "Mounting Hole without connection")
+			(footprints
+				(fp "MountingHole*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+		)
 	)
-	(libraries)
+	(libraries
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Mechanical")
+			(uri "${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym")
+		)
+	)
 	(nets
 		(net
 			(code "1")
@@ -3075,6 +3583,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "TP5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U2")
 				(pin "2")
 				(pinfunction "VO_2")
@@ -3089,6 +3603,12 @@
 				(ref "J1")
 				(pin "1")
 				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP4")
+				(pin "1")
+				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -3121,6 +3641,12 @@
 			(node
 				(ref "L2")
 				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP2")
+				(pin "1")
+				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -3359,6 +3885,12 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
 				(ref "U1")
 				(pin "13")
 				(pinfunction "GND_13")
@@ -3544,6 +4076,12 @@
 				(ref "J3")
 				(pin "1")
 				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP3")
+				(pin "1")
+				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node

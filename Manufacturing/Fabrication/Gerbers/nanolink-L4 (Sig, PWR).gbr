@@ -1,0 +1,58 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1*%
+%TF.CreationDate,Date%
+%TF.ProjectId,nanolink,6e616e6f-6c69-46e6-9b2e-6b696361645f,+ (Unreleased)*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Copper,L4,Inr*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,ComponentPad*%
+%ADD10R,1.700000X1.700000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD11C,1.700000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD12O,2.100000X1.000000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD13O,1.800000X1.000000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.N,VCC*%
+%TO.C,J3*%
+X149615000Y-111190000D03*
+D11*
+%TO.N,/Project Architecture/Nanolink/TXO*%
+X149615000Y-113730000D03*
+%TO.N,/Project Architecture/Nanolink/RXI*%
+X149615000Y-116270000D03*
+%TO.N,GND*%
+X149615000Y-118810000D03*
+%TD*%
+D12*
+%TO.N,Net-(J2-SHELL_GND)*%
+%TO.C,J2*%
+X119000000Y-110680000D03*
+X119000000Y-119320000D03*
+D13*
+X114820000Y-110680000D03*
+X114820000Y-119320000D03*
+%TD*%
+D10*
+%TO.N,+3.3V*%
+%TO.C,J1*%
+X145040000Y-122100000D03*
+D11*
+%TO.N,VCC*%
+X142500000Y-122100000D03*
+%TO.N,+1V8*%
+X139960000Y-122100000D03*
+%TD*%
+M02*

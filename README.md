@@ -28,7 +28,7 @@
 
 | Parameter | Value | 
 | --- | --- |
-| Dimensions | 0.0 × 0.0 mm |
+| Dimensions | 40.0 × 20.0 mm |
 
 ***
 
