@@ -1069,7 +1069,7 @@
         "uuid": "f9e05184-c88b-4a88-ae9c-ab2bdb32be7c"
       }
     ],
-    "used_designators": "#FLG1-5,#PWR1-27,C1-4,D1-4,FID1-3,J1-3,L1-2,R1-7,S1,U1-2",
+    "used_designators": "#FLG1-5,#PWR1-32,C1-4,D1-4,FID1-3,H1-4,J1-3,L1-2,R1-7,S1,TP1-5,U1-2",
     "variants": []
   },
   "sheets": [
@@ -1095,28 +1095,28 @@
     ]
   ],
   "text_variables": {
-    "ASSEMBLY_NOTES": "",
-    "BOARD_NAME": "Nanolink",
-    "COMPANY": "Palmieri Studios",
-    "DESIGNER": "Thiago Palmieri",
-    "FABRICATION_NOTES": "",
-    "GIT_HASH_PCB": "c1446a9",
-    "GIT_HASH_SCH": "1330622",
-    "GIT_URL": "https://github.com/Thiapalm/nanolink.git",
-    "PROJECT_NAME": "Nanolink",
+    "ASSEMBLY_NOTES": "ASSEMBLY NOTES",
+    "BOARD_NAME": "Board Name",
+    "COMPANY": "Company",
+    "DESIGNER": "Author",
+    "FABRICATION_NOTES": "FABRICATION NOTES",
+    "GIT_HASH_PCB": "",
+    "GIT_HASH_SCH": "",
+    "GIT_URL": "",
+    "PROJECT_NAME": "Project Name",
     "RELEASE_BODY_1.0.0": "",
     "RELEASE_BODY_1.0.1": "",
     "RELEASE_BODY_1.0.2": "",
     "RELEASE_BODY_1.1.0": "",
-    "RELEASE_BODY_UNRELEASED": "Version Unreleased not found.",
-    "RELEASE_DATE": "17-Dec-2026",
-    "RELEASE_DATE_NUM": "2026-12-17",
+    "RELEASE_BODY_UNRELEASED": "",
+    "RELEASE_DATE": "DD-MMM-YYYY",
+    "RELEASE_DATE_NUM": "YYYY-MM-DD",
     "RELEASE_TITLE_1.0.0": "",
     "RELEASE_TITLE_1.0.1": "",
     "RELEASE_TITLE_1.0.2": "",
     "RELEASE_TITLE_1.1.0": "",
-    "RELEASE_TITLE_UNRELEASED": "Version Unreleased not found.",
-    "REVISION": "+ (Unreleased)",
+    "RELEASE_TITLE_UNRELEASED": "",
+    "REVISION": "",
     "SHEET_NAME_1": "Cover Page",
     "SHEET_NAME_10": "......................................",
     "SHEET_NAME_11": "......................................",
@@ -1157,7 +1157,7 @@
     "SHEET_NAME_7": "......................................",
     "SHEET_NAME_8": "......................................",
     "SHEET_NAME_9": "......................................",
-    "VARIANT": "DRAFT"
+    "VARIANT": ""
   },
   "tuning_profiles": {
     "meta": {

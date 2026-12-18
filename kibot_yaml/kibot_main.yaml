@@ -575,6 +575,7 @@ definitions:
 
   MPN_FIELD: 'Manufacturer Part Number'
   MAN_FIELD: 'Manufacturer'
+  CPY_FIELD: 'CompanyPN'
 
   # Drill table and drill map parameters =======================================
 
