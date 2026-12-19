@@ -83,8 +83,8 @@
     <textvar name="RELEASE_BODY_1.0.2"/>
     <textvar name="RELEASE_BODY_1.1.0"/>
     <textvar name="RELEASE_BODY_UNRELEASED">Version Unreleased not found.</textvar>
-    <textvar name="RELEASE_DATE">18-Dec-2026</textvar>
-    <textvar name="RELEASE_DATE_NUM">2026-12-18</textvar>
+    <textvar name="RELEASE_DATE">19-Dec-2026</textvar>
+    <textvar name="RELEASE_DATE_NUM">2026-12-19</textvar>
     <textvar name="RELEASE_TITLE_1.0.0"/>
     <textvar name="RELEASE_TITLE_1.0.1"/>
     <textvar name="RELEASE_TITLE_1.0.2"/>
@@ -699,6 +699,7 @@
         <field name="SOURCE_URL">https://www.snapeda.com/parts/USB4105-GF-A-060/Global+Connector+Technology/view-part/</field>
         <field name="STANDARD">Manufacturer Recommendations</field>
         <field name="CompanyPN">T-CON-011</field>
+        <field name="Manufacturer Part Number">USB4105-GF-A-060</field>
         <field name="Footprint">0_connectors:GCT_USB4105-GF-A-060</field>
         <field name="Datasheet">https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-060_GCT.pdf</field>
         <field name="Description">USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole</field>
@@ -712,6 +713,7 @@
       <property name="SOURCE_URL" value="https://www.snapeda.com/parts/USB4105-GF-A-060/Global+Connector+Technology/view-part/"/>
       <property name="STANDARD" value="Manufacturer Recommendations"/>
       <property name="CompanyPN" value="T-CON-011"/>
+      <property name="Manufacturer Part Number" value="USB4105-GF-A-060"/>
       <property name="Sheetname" value="Nanolink"/>
       <property name="Sheetfile" value="Section A - Nanolink.kicad_sch"/>
       <sheetpath names="/Project Architecture/Nanolink/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>

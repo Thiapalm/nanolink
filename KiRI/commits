@@ -1,4 +1,4 @@
-_local_|2026-12-18|root|Local changes not committed|False|True
+_local_|2026-12-19|root|Local changes not committed|False|True
+9329ab0|2026-12-19|thiago palmieri|[SCH] Fixed missing parameter on part|True|False
 5e757f9|2026-12-18|thiago palmieri|[PCB] Placing and Routing, changed to 2 layer|True|True
 aa6c972|2026-12-17|thiago palmieri|[SCH/PCB] Starting of PCB Design|True|True
-bfed757|2026-12-17|thiago palmieri|[SCH] Added missing manufacturer part number|True|False
