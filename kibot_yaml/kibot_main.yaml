@@ -564,7 +564,7 @@ definitions:
   DESIGNER: Thiago Palmieri
 
   LOGO: 'Logos/palmieri_studios.png'
-  GIT_URL: 'https://github.com/Thiapalm/nanolink'
+  GIT_URL: 'https://github.com/Thiapalm/nanolink.git'
 
   # Preflight ==================================================================
 
