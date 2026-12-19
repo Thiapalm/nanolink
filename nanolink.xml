@@ -74,7 +74,7 @@
 11)	REFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.
 
 12)	CONFIRM SPACE WIDTHS AND SPACINGS.</textvar>
-    <textvar name="GIT_HASH_PCB">b0b8980</textvar>
+    <textvar name="GIT_HASH_PCB">64ca103</textvar>
     <textvar name="GIT_HASH_SCH">1330622</textvar>
     <textvar name="GIT_URL">https://github.com/Thiapalm/nanolink.git</textvar>
     <textvar name="PROJECT_NAME">Nanolink</textvar>
@@ -1678,6 +1678,30 @@
     </libpart>
   </libparts>
   <libraries>
+    <library logical="0_capacitors">
+      <uri>${KIPRJMOD}/lib/lib_sym/0_capacitors.kicad_sym</uri>
+    </library>
+    <library logical="0_chips">
+      <uri>${KIPRJMOD}/lib/lib_sym/0_chips.kicad_sym</uri>
+    </library>
+    <library logical="0_connectors">
+      <uri>${KIPRJMOD}/lib/lib_sym/0_connectors.kicad_sym</uri>
+    </library>
+    <library logical="0_diodes">
+      <uri>${KIPRJMOD}/lib/lib_sym/0_diodes.kicad_sym</uri>
+    </library>
+    <library logical="0_ferrites">
+      <uri>${KIPRJMOD}/lib/lib_sym/0_ferrites.kicad_sym</uri>
+    </library>
+    <library logical="0_helpers">
+      <uri>${KIPRJMOD}/lib/lib_sym/0_helpers.kicad_sym</uri>
+    </library>
+    <library logical="0_leds">
+      <uri>${KIPRJMOD}/lib/lib_sym/0_leds.kicad_sym</uri>
+    </library>
+    <library logical="0_resistors">
+      <uri>${KIPRJMOD}/lib/lib_sym/0_resistors.kicad_sym</uri>
+    </library>
     <library logical="Connector">
       <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
     </library>

@@ -1,112 +1,16 @@
-ERC report (2026-12-19T20:44:07, Encoding UTF8)
+ERC report (2026-12-19T22:07:22, Encoding UTF8)
 
 ***** Sheet /
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_resistors'
-    ; warning
-    @(0.3302 mm, 0.6858 mm): Symbol R1 [CRCW06035K10FKEC]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_connectors'
-    ; warning
-    @(0.4064 mm, 1.4986 mm): Symbol J3 [Conn_01x04]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_connectors'
-    ; warning
-    @(0.6223 mm, 0.7366 mm): Symbol J2 [USB4105-GF-A-060]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_ferrites'
-    ; warning
-    @(0.889 mm, 1.0541 mm): Symbol L1 [MPZ2012S331AT000]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_ferrites'
-    ; warning
-    @(0.9144 mm, 0.5842 mm): Symbol L2 [MPZ2012S331AT000]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_resistors'
-    ; warning
-    @(1.016 mm, 0.7112 mm): Symbol R2 [CRCW06035K10FKEC]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_diodes'
-    ; warning
-    @(1.0414 mm, 1.0795 mm): Symbol D1 [SP0502BAHT]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_resistors'
-    ; warning
-    @(1.1303 mm, 0.9398 mm): Symbol R3 [CRCW060333R0FKEA]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_resistors'
-    ; warning
-    @(1.1303 mm, 0.9906 mm): Symbol R4 [CRCW060333R0FKEA]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_capacitors'
-    ; warning
-    @(1.5748 mm, 0.5969 mm): Symbol C1 [06036D106MAT2A]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_capacitors'
-    ; warning
-    @(1.651 mm, 1.3462 mm): Symbol C4 [0805B104K500CT]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_chips'
-    ; warning
-    @(1.7272 mm, 0.5588 mm): Symbol U2 [AMS1117-1.8]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_capacitors'
-    ; warning
-    @(1.8288 mm, 1.0033 mm): Symbol C2 [EMK107ABJ475KA-T]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_capacitors'
-    ; warning
-    @(1.8923 mm, 0.5969 mm): Symbol C3 [EMK107ABJ475KA-T]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_chips'
-    ; warning
-    @(1.905 mm, 1.2573 mm): Symbol U1 [FT230XS]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_leds'
-    ; warning
-    @(2.1844 mm, 0.5207 mm): Symbol D2 [SML-LX0603GW-TR]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_resistors'
-    ; warning
-    @(2.2098 mm, 0.6223 mm): Symbol R7 [ERJ-3GEYJ331V]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_leds'
+[lib_symbol_mismatch]: Symbol 'LTST-C191KSKT' doesn't match copy in library '0_leds'
     ; warning
     @(2.4892 mm, 0.4699 mm): Symbol D3 [LTST-C191KSKT]
 
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_helpers'
-    ; warning
-    @(2.4892 mm, 1.3843 mm): Symbol FID1 [Fiducial]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_helpers'
-    ; warning
-    @(2.4892 mm, 1.4351 mm): Symbol FID2 [Fiducial]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_helpers'
-    ; warning
-    @(2.4892 mm, 1.4859 mm): Symbol FID3 [Fiducial]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_resistors'
-    ; warning
-    @(2.5146 mm, 0.6223 mm): Symbol R5 [ERJ-3GEYJ331V]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_connectors'
-    ; warning
-    @(2.5273 mm, 1.016 mm): Symbol J1 [G800LR305018EU]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_helpers'
-    ; warning
-    @(2.54 mm, 1.0922 mm): Symbol S1 [MSA-G]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_leds'
+[lib_symbol_mismatch]: Symbol 'LTST-C191KSKT' doesn't match copy in library '0_leds'
     ; warning
     @(2.6162 mm, 0.4699 mm): Symbol D4 [LTST-C191KSKT]
-
-[lib_symbol_issues]: The current configuration does not include the symbol library '0_resistors'
-    ; warning
-    @(2.6416 mm, 0.6223 mm): Symbol R6 [ERJ-3GEYJ331V]
 
 ***** Sheet /Block Diagram/
 ***** Sheet /Project Architecture/
 ***** Sheet /Project Architecture/Nanolink/
 ***** Sheet /Revision History/
- ** ERC messages: 26  Errors 0  Warnings 26
+ ** ERC messages: 2  Errors 0  Warnings 2
