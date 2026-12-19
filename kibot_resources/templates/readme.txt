@@ -1,12 +1,12 @@
 <p align="center" width="100%">
-  <img alt="Logo" width="33%" src="Logos/dummy_logo.svg">
+  <img alt="Logo" width="33%" src="${LOGO}">
 </p>
 
 <h1 align="center">${BOARD_NAME}</h1>
 
 <p align="center" width="100%">
   <a href="${GIT_URL}/actions/workflows/ci.yaml">
-    <img alt="CI Badge" src="${GIT_URL}/actions/workflows/ci.yaml/badge.svg?branch=">
+    <img alt="CI Badge" src="${GIT_URL}/actions/workflows/ci.yaml/badge.svg?branch=main">
   </a>
 </p>
 
