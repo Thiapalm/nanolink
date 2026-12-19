@@ -7654,6 +7654,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number" "USB4105-GF-A-060"
+			(at 62.23 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "B7"
 			(uuid "3a1c4c23-a5f4-430a-90ae-8fac356df559")
 		)
