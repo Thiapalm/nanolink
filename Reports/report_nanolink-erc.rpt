@@ -1,16 +1,8 @@
-ERC report (2026-12-19T22:07:22, Encoding UTF8)
+ERC report (2026-12-19T22:29:01, Encoding UTF8)
 
 ***** Sheet /
-[lib_symbol_mismatch]: Symbol 'LTST-C191KSKT' doesn't match copy in library '0_leds'
-    ; warning
-    @(2.4892 mm, 0.4699 mm): Symbol D3 [LTST-C191KSKT]
-
-[lib_symbol_mismatch]: Symbol 'LTST-C191KSKT' doesn't match copy in library '0_leds'
-    ; warning
-    @(2.6162 mm, 0.4699 mm): Symbol D4 [LTST-C191KSKT]
-
 ***** Sheet /Block Diagram/
 ***** Sheet /Project Architecture/
 ***** Sheet /Project Architecture/Nanolink/
 ***** Sheet /Revision History/
- ** ERC messages: 2  Errors 0  Warnings 2
+ ** ERC messages: 0  Errors 0  Warnings 0

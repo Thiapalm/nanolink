@@ -1,5 +1,5 @@
 ** Drc report for nanolink.kicad_pcb **
-** Created on 2026-12-19T22:07:27 **
+** Created on 2026-12-19T22:29:06 **
 
 ** Found 3 DRC violations **
 [lib_footprint_mismatch]: Footprint 'Fiducial_0.5mm_Mask1mm' does not match copy in library 'Fiducial'

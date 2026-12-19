@@ -1560,6 +1560,7 @@
         <field name="Sim.Pins">1=A 2=K</field>
         <field name="Sim.Params">temp=24</field>
         <field name="Manufacturer Part Number">LTST-C191KSKT</field>
+        <field name="CompanyPN">T-LED-006</field>
       </fields>
       <pins>
         <pin num="1" name="K" type="passive"/>
