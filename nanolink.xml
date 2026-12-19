@@ -74,7 +74,7 @@
 11)	REFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.
 
 12)	CONFIRM SPACE WIDTHS AND SPACINGS.</textvar>
-    <textvar name="GIT_HASH_PCB">4b74807</textvar>
+    <textvar name="GIT_HASH_PCB">b0b8980</textvar>
     <textvar name="GIT_HASH_SCH">1330622</textvar>
     <textvar name="GIT_URL">https://github.com/Thiapalm/nanolink</textvar>
     <textvar name="PROJECT_NAME">Nanolink</textvar>
@@ -1450,7 +1450,7 @@
       <description>USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole</description>
       <docs>https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-060_GCT.pdf</docs>
       <fields>
-        <field name="Reference">J2</field>
+        <field name="Reference">J</field>
         <field name="Value">USB4105-GF-A-060</field>
         <field name="Footprint">0_connectors:GCT_USB4105-GF-A-060</field>
         <field name="Datasheet">https://s3.amazonaws.com/snapeda/datasheet/USB4105-GF-A-060_GCT.pdf</field>
