@@ -1639,26 +1639,24 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -15.24 13.97 0)
+			(property "Reference" "J2"
+				(at 0 17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
 			(property "Value" "USB4105-GF-A-060"
-				(at -15.24 -27.94 0)
+				(at 0 15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
 			(property "Footprint" "0_connectors:GCT_USB4105-GF-A-060"
@@ -1782,6 +1780,17 @@
 				)
 			)
 			(property "CompanyPN" "T-CON-011"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "USB4105-GF-A-060"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
