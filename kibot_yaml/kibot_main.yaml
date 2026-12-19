@@ -563,7 +563,7 @@ definitions:
   COMPANY: Palmieri Studios
   DESIGNER: Thiago Palmieri
 
-  LOGO: 'Logos/palmieri_studios.jpg'
+  LOGO: 'Logos/palmieri_studios.png'
   GIT_URL: 'https://github.com/Thiapalm/nanolink.git'
 
   # Preflight ==================================================================
@@ -575,6 +575,7 @@ definitions:
 
   MPN_FIELD: 'Manufacturer Part Number'
   MAN_FIELD: 'Manufacturer'
+  CPY_FIELD: 'CompanyPN'
 
   # Drill table and drill map parameters =======================================
 

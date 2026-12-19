@@ -1,0 +1,19 @@
+** Drc report for nanolink.kicad_pcb **
+** Created on 2026-12-19T22:29:06 **
+
+** Found 3 DRC violations **
+[lib_footprint_mismatch]: Footprint 'Fiducial_0.5mm_Mask1mm' does not match copy in library 'Fiducial'
+    ; warning
+    @(152.5 mm, 102.8 mm): Footprint FID3
+[lib_footprint_mismatch]: Footprint 'Fiducial_0.5mm_Mask1mm' does not match copy in library 'Fiducial'
+    ; warning
+    @(122.5 mm, 119.2 mm): Footprint FID2
+[lib_footprint_mismatch]: Footprint 'Fiducial_0.5mm_Mask1mm' does not match copy in library 'Fiducial'
+    ; warning
+    @(152.5 mm, 119.2 mm): Footprint FID1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

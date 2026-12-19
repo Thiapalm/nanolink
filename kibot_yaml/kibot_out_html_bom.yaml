@@ -31,6 +31,7 @@ outputs:
       - "Description"
       - "@MAN_FIELD@"
       - "@MPN_FIELD@"
+      - "@CPN_FIELD@"
       - "Supplier Part Number"
       # - "arrow#"
       # - "digikey#"
@@ -47,3 +48,4 @@ definitions:
   DIR: Manufacturing/Assembly
   MPN_FIELD: 'Manufacturer Part Number'
   MAN_FIELD: 'Manufacturer'
+  CPN_FIELD: 'CompanyPN'
