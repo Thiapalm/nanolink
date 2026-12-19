@@ -76,7 +76,7 @@
 12)	CONFIRM SPACE WIDTHS AND SPACINGS.</textvar>
     <textvar name="GIT_HASH_PCB">b0b8980</textvar>
     <textvar name="GIT_HASH_SCH">1330622</textvar>
-    <textvar name="GIT_URL">https://github.com/Thiapalm/nanolink</textvar>
+    <textvar name="GIT_URL">https://github.com/Thiapalm/nanolink.git</textvar>
     <textvar name="PROJECT_NAME">Nanolink</textvar>
     <textvar name="RELEASE_BODY_1.0.0"/>
     <textvar name="RELEASE_BODY_1.0.1"/>

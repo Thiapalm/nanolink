@@ -1,12 +1,12 @@
 <p align="center" width="100%">
-  <img alt="Logo" width="33%" src="${LOGO}">
+  <img alt="Logo" width="33%" src="Logos/dummy_logo.svg">
 </p>
 
 <h1 align="center">Nanolink</h1>
 
 <p align="center" width="100%">
-  <a href="https://github.com/Thiapalm/nanolink/actions/workflows/ci.yaml">
-    <img alt="CI Badge" src="https://github.com/Thiapalm/nanolink/actions/workflows/ci.yaml/badge.svg?branch=main">
+  <a href="https://github.com/Thiapalm/nanolink.git/actions/workflows/ci.yaml">
+    <img alt="CI Badge" src="https://github.com/Thiapalm/nanolink.git/actions/workflows/ci.yaml/badge.svg?branch=">
   </a>
 </p>
 
