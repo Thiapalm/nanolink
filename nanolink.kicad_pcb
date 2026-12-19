@@ -4805,6 +4805,19 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number" "USB4105-GF-A-060"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ab128f9-71e5-48fb-946c-b63a3725a1cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/3e435746-a4d3-4936-aed8-d740e0e01de4")
 		(sheetname "/Project Architecture/Nanolink/")
 		(sheetfile "Section A - Nanolink.kicad_sch")
