@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/tmp-kibot-net_sch_print-vyz5p7sq/nanolink.kicad_sch")
+		(source "/tmp/tmp-kibot-net_sch_print-d5jhqxqw/nanolink.kicad_sch")
 		(date "Date")
 		(tool "Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1")
 		(textvar
@@ -23,8 +23,7 @@
 		(textvar
 			(name "PROJECT_NAME") "Nanolink")
 		(textvar
-			(name "RELEASE_BODY_1.0.0")
-		)
+			(name "RELEASE_BODY_1.0.0") "Version 1.0.0 not found.")
 		(textvar
 			(name "RELEASE_BODY_1.0.1")
 		)
@@ -41,8 +40,7 @@
 		(textvar
 			(name "RELEASE_DATE_NUM") "2026-12-19")
 		(textvar
-			(name "RELEASE_TITLE_1.0.0")
-		)
+			(name "RELEASE_TITLE_1.0.0") "Version 1.0.0 not found.")
 		(textvar
 			(name "RELEASE_TITLE_1.0.1")
 		)
@@ -137,7 +135,7 @@
 		(textvar
 			(name "SHEET_NAME_9") "......................................")
 		(textvar
-			(name "VARIANT") "PRELIMINARY")
+			(name "VARIANT") "CHECKED")
 		(sheet
 			(number "1")
 			(name "/")
