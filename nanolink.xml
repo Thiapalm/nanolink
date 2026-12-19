@@ -56,7 +56,7 @@
 		UL94V-0 REQUIREMENTS.
 	B.	Tg 170 C OR EQUIVALENT.
 	C.	EQUIVALENT MATERIAL SHALL BE RoHS COMPLIANT, 
-		HALOGEN FREE AND APPROVED BY COMPANY.
+		HALOGEN FREE AND APPROVED BY PALMIERI STUDIOS.
 
 10)	DESIGN GEOMETRY MINIMUM FEATURE SIZES:
 
@@ -74,9 +74,9 @@
 11)	REFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.
 
 12)	CONFIRM SPACE WIDTHS AND SPACINGS.</textvar>
-    <textvar name="GIT_HASH_PCB">06dad6c</textvar>
+    <textvar name="GIT_HASH_PCB">4b74807</textvar>
     <textvar name="GIT_HASH_SCH">1330622</textvar>
-    <textvar name="GIT_URL">https://github.com/Thiapalm/nanolink.git</textvar>
+    <textvar name="GIT_URL">https://github.com/Thiapalm/nanolink</textvar>
     <textvar name="PROJECT_NAME">Nanolink</textvar>
     <textvar name="RELEASE_BODY_1.0.0"/>
     <textvar name="RELEASE_BODY_1.0.1"/>
