@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/tmp-kibot-net_sch_print-fd2ewd6l/nanolink.kicad_sch")
+		(source "/tmp/tmp-kibot-net_sch_print-8xl020ln/nanolink.kicad_sch")
 		(date "Date")
 		(tool "Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1")
 		(textvar
@@ -36,9 +36,9 @@
 		(textvar
 			(name "RELEASE_BODY_UNRELEASED") "Version Unreleased not found.")
 		(textvar
-			(name "RELEASE_DATE") "19-Dec-2026")
+			(name "RELEASE_DATE") "20-Dec-2026")
 		(textvar
-			(name "RELEASE_DATE_NUM") "2026-12-19")
+			(name "RELEASE_DATE_NUM") "2026-12-20")
 		(textvar
 			(name "RELEASE_TITLE_1.0.0") "Version 1.0.0 not found.")
 		(textvar
@@ -53,7 +53,7 @@
 		(textvar
 			(name "RELEASE_TITLE_UNRELEASED") "Version Unreleased not found.")
 		(textvar
-			(name "REVISION") "+ (Unreleased)")
+			(name "REVISION") "1.0.0+ (Unreleased)")
 		(textvar
 			(name "SHEET_NAME_1") "Cover Page")
 		(textvar
@@ -143,7 +143,7 @@
 			(title_block
 				(title)
 				(company "Palmieri Studios")
-				(rev "+ (Unreleased)")
+				(rev "1.0.0+ (Unreleased)")
 				(date "Date")
 				(source "nanolink.kicad_sch")
 				(comment
@@ -191,7 +191,7 @@
 			(title_block
 				(title "Block Diagram")
 				(company "Palmieri Studios")
-				(rev "+ (Unreleased)")
+				(rev "1.0.0+ (Unreleased)")
 				(date "Date")
 				(source "Block Diagram.kicad_sch")
 				(comment
@@ -239,7 +239,7 @@
 			(title_block
 				(title "Project Architecture")
 				(company "Palmieri Studios")
-				(rev "+ (Unreleased)")
+				(rev "1.0.0+ (Unreleased)")
 				(date "Date")
 				(source "Project Architecture.kicad_sch")
 				(comment
@@ -287,7 +287,7 @@
 			(title_block
 				(title "Nanolink")
 				(company "Palmieri Studios")
-				(rev "+ (Unreleased)")
+				(rev "1.0.0+ (Unreleased)")
 				(date "Date")
 				(source "Section A - Nanolink.kicad_sch")
 				(comment
@@ -335,7 +335,7 @@
 			(title_block
 				(title "Revision History")
 				(company "Palmieri Studios")
-				(rev "+ (Unreleased)")
+				(rev "1.0.0+ (Unreleased)")
 				(date "Date")
 				(source "Revision History.kicad_sch")
 				(comment
