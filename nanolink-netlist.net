@@ -1,9 +1,9 @@
 (export
 	(version "E")
 	(design
-		(source "/tmp/tmp-kibot-net_sch_print-8xl020ln/nanolink.kicad_sch")
+		(source "/tmp/tmp-kibot-net_sch_print-7hrfv2vd/nanolink.kicad_sch")
 		(date "Date")
-		(tool "Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1")
+		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
 			(name "ASSEMBLY_NOTES") "ASSEMBLY NOTES (UNLESS OTHERWISE SPECIFIED)\n\n1)	DO NOT POPULATE PARTS ARE MARKED WITH A RED CROSS.\n\n2)	DO NOT POPULATE PARTS ARE NOT PRESENT IN THE BOM.\n\n3)	IF CONFLICTING INFORMATION IS FOUND BETWEEN THE ASSEMBLY\n	FILE AND BOM, BOM SHOULD BE USED AS THE MAIN SOURCE.\n\n4)	CONFORMAL COATING IS NOT REQUIRED.\n\n5)	DOT IDENTIFIES PIN #1 LOCATION AND DEVICE ORIENTATION\n	WHEN VIEWED FROM THE TOP.")
 		(textvar
@@ -36,9 +36,9 @@
 		(textvar
 			(name "RELEASE_BODY_UNRELEASED") "Version Unreleased not found.")
 		(textvar
-			(name "RELEASE_DATE") "20-Dec-2026")
+			(name "RELEASE_DATE") "21-Dec-2026")
 		(textvar
-			(name "RELEASE_DATE_NUM") "2026-12-20")
+			(name "RELEASE_DATE_NUM") "2026-12-21")
 		(textvar
 			(name "RELEASE_TITLE_1.0.0") "Version 1.0.0 not found.")
 		(textvar

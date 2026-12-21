@@ -3,7 +3,7 @@
   <design>
     <source>/github/workspace/nanolink.kicad_sch</source>
     <date>Date1</date>
-    <tool>Eeschema 10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1</tool>
+    <tool>Eeschema 10.0.9-10.0.9~ubuntu26.04.1</tool>
     <textvar name="ASSEMBLY_NOTES">ASSEMBLY NOTES (UNLESS OTHERWISE SPECIFIED)
 
 1)	DO NOT POPULATE PARTS ARE MARKED WITH A RED CROSS.
@@ -83,8 +83,8 @@
     <textvar name="RELEASE_BODY_1.0.2"/>
     <textvar name="RELEASE_BODY_1.1.0"/>
     <textvar name="RELEASE_BODY_UNRELEASED">Version Unreleased not found.</textvar>
-    <textvar name="RELEASE_DATE">20-Dec-2026</textvar>
-    <textvar name="RELEASE_DATE_NUM">2026-12-20</textvar>
+    <textvar name="RELEASE_DATE">21-Dec-2026</textvar>
+    <textvar name="RELEASE_DATE_NUM">2026-12-21</textvar>
     <textvar name="RELEASE_TITLE_1.0.0">Version 1.0.0 not found.</textvar>
     <textvar name="RELEASE_TITLE_1.0.1"/>
     <textvar name="RELEASE_TITLE_1.0.2"/>
